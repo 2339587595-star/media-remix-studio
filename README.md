@@ -68,11 +68,11 @@
 
 以下 3 支成片均由本仓库工具链产出并经人工终审通过，覆盖抠像特效、HTML 动态叙事与长篇跨集混剪三类典型场景（托管于 [v1.0-showcase Release](https://github.com/2339587595-star/media-remix-studio/releases/tag/v1.0-showcase)）：
 
-| 场景类型 | 剧集 | 作品 | 技术要点 | 样本文件 |
+| 验证维度 | 剧集 / 作品 | 核心链路与涉及模块 | 时长 / 体积 | 样本 |
 |---|---|---|---|---|
-| 抠像与破画转场 | 《背着善宰跑》 | 六镜发丝破画接力 A03 | RVM 发丝级前景抠像 + 连续破画接力（12.1 MB） | [01_lovely-runner_rvm-hair-breakout-a03.mp4](https://github.com/2339587595-star/media-remix-studio/releases/download/v1.0-showcase/01_lovely-runner_rvm-hair-breakout-a03.mp4) |
-| HTML 动态叙事 | 《兰香如故》 | 镜中岁月·故人渐远 HTML v04 | HTML/CSS 帧渲染 + 空座转场叙事（8.6 MB） | [02_lanxiang-rugu_mirror-of-years-html-v04.mp4](https://github.com/2339587595-star/media-remix-studio/releases/download/v1.0-showcase/02_lanxiang-rugu_mirror-of-years-html-v04.mp4) |
-| 长篇跨集混剪 | 《眼泪女王》 | 你最可惜了·全季跨集虐甜对照 | 128 秒长弧线跨集结构对照与节奏编排（37.5 MB） | [03_queen-of-tears_epic-128s-cross-episode.mp4](https://github.com/2339587595-star/media-remix-studio/releases/download/v1.0-showcase/03_queen-of-tears_epic-128s-cross-episode.mp4) |
+| 前景抠像与多层合成 | 《背着善宰跑》· 六镜发丝破画接力 | RVM 前景人像分割 + 多镜破画衔接（`rvm_matte.py`、`ae_fx.py`） | 24.0s / 12.1 MB | [MP4](https://github.com/2339587595-star/media-remix-studio/releases/download/v1.0-showcase/01_lovely-runner_rvm-hair-breakout-a03.mp4) |
+| 程序化动效渲染 | 《兰香如故》· 镜中岁月·故人渐远 | HTML/CSS 驱动版式动效与逐帧渲染（`render_helpers.py`） | 27.5s / 8.6 MB | [MP4](https://github.com/2339587595-star/media-remix-studio/releases/download/v1.0-showcase/02_lanxiang-rugu_mirror-of-years-html-v04.mp4) |
+| 长时序跨集编排 | 《眼泪女王》· 全季跨集虐甜对照 | 全季镜头检索 + 2 分钟级结构对照与节奏对齐（`shotlib.py`、`rhythm_compare.py`） | 127.8s / 37.5 MB | [MP4](https://github.com/2339587595-star/media-remix-studio/releases/download/v1.0-showcase/03_queen-of-tears_epic-128s-cross-episode.mp4) |
 
 ---
 
