@@ -1,0 +1,10 @@
+# Core runtime dependencies for tools/video_production, templates, and local apps
+numpy>=1.24
+opencv-python>=4.8
+Pillow>=10
+scipy>=1.10
+soundfile>=0.12
+matplotlib>=3.7
+imageio-ffmpeg>=0.4.9
+librosa>=0.10
+requests>=2.32

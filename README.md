@@ -49,9 +49,10 @@
 - **问题**：在多轮制作会话中，随着工具日志、选镜记录和返修反馈不断累积，模型会逐渐遗忘早期约束（如画幅裁切规则、字幕安全区、音频响度或禁用转场），并在自查阶段放松标准。
 - **依据**：
   - [Lost in the Middle (Liu et al., TACL 2024)](https://arxiv.org/abs/2307.03172) 证明语言模型对长上下文中段信息的利用呈现明显的 U 型衰减，单纯扩大上下文窗口并不能保证规则被稳定遵守；
-  - Anthropic 在 [Effective Context Engineering for AI Agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) 与 [Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents) 中指出，长程运行会产生上下文退化（context rot），生产级系统应优先采用**确定性代码工作流（workflows）+ 外部验证闭环**，而不是依赖模型自觉维护全量状态。
+  - Anthropic 在 [Effective Context Engineering for AI Agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)、[Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents) 与 [Effective Harnesses for Long-Running Agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents) 中指出，长程运行会产生上下文退化（context rot）与过早宣称完成的问题，生产级系统应采用**确定性代码工作流 + 渐进式披露 + 可验证交付清单**；
+  - 完整的设计依据见 [`docs/methods/系统设计依据.md`](docs/methods/系统设计依据.md)。
 - **工程实现**：
-  - **上下文分层**：将必读约束压缩为极短入口（`docs/00_从这里开始.md`、`docs/禁用清单.md`），其余阶段细节按需检索（`docs/SOP分阶段/`、`docs/做片SOP.md`）；
+  - **上下文分层**：将必读约束压缩为极短入口（`docs/00_从这里开始.md`、`docs/禁用清单.md`），67 篇方法卡与操作规范按需检索（`docs/SOP分阶段/`、`docs/methods/`）；
   - **脚本门禁**：开剪前运行 `process_gate.py` 校验任务前置条件，交付前运行 `check_delivery.py` 执行自动化技术检查，将规则检查从“模型记忆”转移到“代码断言”。
 
 ### 3. 明确人机分工边界：工程锁定中等下限，人类负责审美终审
@@ -83,24 +84,46 @@ media-remix-studio/
 ├── apps/                        # 本地轻量协作应用源码
 │   ├── remix_workbench/         # 二创中控工作台（素材、配乐、特效研究与本地渲染）
 │   ├── creator_publisher/       # 多平台发布台与插件（纯源码，无本地凭据）
+│   ├── creator_desk/            # 零依赖纯前端本地发片台（浏览器打开即用）
 │   ├── bgm_audition/            # 配乐试听与批量筛选脚本
 │   └── storyboard_previews/     # 分镜预览插件
 ├── tools/
+│   ├── check_env.py             # Python / FFmpeg / 依赖环境自检脚本
 │   ├── video_production/        # 40+ 检索、切点、抽帧、抠像、调色、节奏对比与门禁脚本
+│   │   ├── S09速切模板/          # 可直接运行的斜角滑入速切模板（JSON -> 1080p MP4）
+│   │   ├── 倒放回卷模板/         # 可直接运行的倒带回放模板（自动压拍）
+│   │   └── 至少并非孤独过_三层字幕模板/  # 零依赖 CSV -> 动态 ASS 三层字幕模板
 │   └── review_deck/             # 轻量看片台生成脚本与静态页面模板
-├── docs/                        # 协作入口、分阶段 SOP、禁用清单与省额度看图规范
+├── docs/
+│   ├── 00_从这里开始.md          # 最小必读入口与约束总纲
+│   ├── 禁用清单.md               # 已知翻车项硬性约束
+│   ├── SOP分阶段/               # 接单、拆参考、小样、成片、自查交付、验收收尾
+│   └── methods/                 # 67 篇方法论与实战规范
+│       ├── 系统设计依据.md       # 智能体架构设计依据与文献引用
+│       ├── 高通过率黄金标准.md    # 质量基线与验收经验
+│       ├── 新剧素材库怎么建.md    # 从采集、OCR、向量索引到交付门的建库规范
+│       └── 特效与剪辑手法/       # 44 篇可复用特效与剪辑方法卡（含 特效目录.md）
+├── QUICKSTART.md                # 开箱即用操作指南（区分零素材可用与需自备库模块）
+├── requirements.txt             # 核心轻量依赖
+├── requirements-ml.txt          # 可选 GPU/ML 依赖（CLIP 检索 / RVM 抠像 / Whisper）
+├── .env.example                 # 可选本地路径环境变量示例
 └── .gitignore                   # 排除音视频、模型权重、虚拟环境、缓存与本地凭据
 ```
 
 ---
 
-## 环境要求与使用说明
+## 快速上手
 
-- **Python** 3.10+
-- **FFmpeg**（需配置在系统 `PATH` 中）
-- **Node.js** 18+（部分前端界面与脚本工具依赖）
+详细操作见 [`QUICKSTART.md`](QUICKSTART.md)。最小安装与自检：
 
-各子应用（`apps/remix_workbench/`、`apps/creator_publisher/`、`apps/bgm_audition/`）均包含独立 `README.md`，按对应目录说明安装依赖并配置本地路径后即可运行。`.gitignore` 已默认屏蔽所有媒体文件、模型权重、数据库、Cookie 与凭据目录。
+```bash
+pip install -r requirements.txt
+python tools/check_env.py
+```
+
+其中**无需自备剧集素材库即可直接运行**的模块包括：三层动态字幕模板（`至少并非孤独过_三层字幕模板`）、`rhythm_compare.py --spec` 参考片量化、`S09速切模板`、`倒放回卷模板`、`process_gate.py core` 以及纯前端本地发片台 `apps/creator_desk/dist/index.html`。
+
+涉及全剧检索与批量生产的模块需先按 [`docs/methods/新剧素材库怎么建.md`](docs/methods/新剧素材库怎么建.md) 准备本地片源与索引，并按 `.env.example` 配置路径。
 
 ---
 
@@ -110,3 +133,5 @@ media-remix-studio/
 2. Fu, C., Dai, Y., Luo, Y., Li, L., Ren, S., Zhang, R., et al. (2024). *Video-MME: The First-Ever Comprehensive Evaluation Benchmark of Multi-modal LLMs in Video Analysis*. https://arxiv.org/abs/2405.21075
 3. Anthropic Engineering. *Building Effective Agents*. https://www.anthropic.com/engineering/building-effective-agents
 4. Anthropic Engineering. *Effective Context Engineering for AI Agents*. https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents
+5. Anthropic Engineering. *Effective Harnesses for Long-Running Agents*. https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents
+6. Ng, A. (2024). *Agentic AI* (four agentic design patterns: Reflection, Tool Use, Planning, Multi-Agent). DeepLearning.AI. https://www.deeplearning.ai/short-courses/agentic-ai/

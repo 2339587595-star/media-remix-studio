@@ -1,0 +1,7 @@
+# Optional heavy ML / GPU dependencies
+# Only needed for visual/dialogue indexing (shotlib.py, embed_lib.py, find_shots.py)
+# and foreground matting (rvm_matte.py).
+torch>=2.1
+open-clip-torch>=2.24
+onnxruntime>=1.16
+openai-whisper>=20231117

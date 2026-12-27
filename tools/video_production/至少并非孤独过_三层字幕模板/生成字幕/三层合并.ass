@@ -1,0 +1,201 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Head,Source Han Serif SC Heavy,126,&H00FEFEFD,&H000000FF,&HA5181A22,&HBB1C2128,0,0,0,0,100,100,0,0,1,0.35,.25,7,0,0,0,1
+Style: Thin,Microsoft YaHei Light,43,&H00F3F3EF,&H000000FF,&HA2152026,&H9A232731,0,0,0,0,100,100,1,0,1,.55,.6,7,0,0,0,1
+Style: Foot,Microsoft YaHei,12,&H00ECEEEC,&H000000FF,&HB02D3033,&HBA192128,0,0,0,0,100,100,.3,0,1,.25,.2,7,0,0,0,1
+Style: Latin,Baskerville Old Face,13,&H00F7F7F0,&H000000FF,&HB015181D,&HBA192128,0,0,0,0,100,100,1.2,0,1,.28,.3,7,0,0,0,1
+Style: Line,SimSun,63,&H00FFFFFF,&H000000FF,&H942C2526,&H77242325,-1,0,0,0,100,100,6,0,1,1.25,1.3,5,0,0,0,1
+Style: Figure,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:06.77,0:00:07.04,Figure,,0,0,0,,{\pos(211,743)\1c&HBEBCBB&\p1\fad(75,140)}m 0 24 l 12 6 20 0 12 15 4 28
+Dialogue: 1,0:00:07.03,0:00:12.54,Figure,,0,0,0,,{\pos(165,800)\1c&HD2D6D9&\p1\fad(230,340)}m 0 53 b 23 40 51 9 72 0 b 64 12 48 30 23 45 b 13 50 6 52 0 53
+Dialogue: 1,0:00:06.67,0:00:09.16,Figure,,0,0,0,,{\pos(142,767)\1c&H773C14&\p1\fad(210,90)}m 15 0 b 23 0 30 7 30 15 b 30 23 23 30 15 30 b 7 30 0 23 0 15 b 0 7 7 0 15 0
+Dialogue: 1,0:00:09.02,0:00:12.54,Figure,,0,0,0,,{\pos(153,766)\1c&H773C14&\p1\fad(180,300)}m 2 0 l 8 0 b 9 0 10 1 10 3 l 10 130 b 10 132 9 133 8 133 l 2 133 b 1 133 0 132 0 130 l 0 3 b 0 1 1 0 2 0
+Dialogue: 3,0:00:10.99,0:00:12.54,Thin,,0,0,0,,{\pos(507,861)\fs28\1c&H613619&\fad(160,310)}。
+Dialogue: 1,0:00:09.11,0:00:12.54,Latin,,0,0,0,,{\pos(173,926)\fad(225,290)}AGA
+Dialogue: 1,0:00:09.21,0:00:12.54,Foot,,0,0,0,,{\pos(216,927)\1a&H36&\fad(150,290)}孤雏  ·  行人路里穿梭
+Dialogue: 1,0:00:09.29,0:00:12.54,Foot,,0,0,0,,{\pos(173,943)\1a&H4A&\fad(170,310)}《孤雏》  ·  词 林若宁  /  曲 AGA
+Dialogue: 1,0:00:19.08,0:00:19.35,Figure,,0,0,0,,{\pos(211,743)\1c&HBEBCBB&\p1\fad(75,140)}m 0 24 l 12 6 20 0 12 15 4 28
+Dialogue: 1,0:00:19.34,0:00:23.80,Figure,,0,0,0,,{\pos(165,800)\1c&HD2D6D9&\p1\fad(230,340)}m 0 53 b 23 40 51 9 72 0 b 64 12 48 30 23 45 b 13 50 6 52 0 53
+Dialogue: 1,0:00:18.98,0:00:21.12,Figure,,0,0,0,,{\pos(142,767)\1c&H773C14&\p1\fad(210,90)}m 15 0 b 23 0 30 7 30 15 b 30 23 23 30 15 30 b 7 30 0 23 0 15 b 0 7 7 0 15 0
+Dialogue: 1,0:00:20.98,0:00:23.80,Figure,,0,0,0,,{\pos(153,766)\1c&H773C14&\p1\fad(180,300)}m 2 0 l 8 0 b 9 0 10 1 10 3 l 10 130 b 10 132 9 133 8 133 l 2 133 b 1 133 0 132 0 130 l 0 3 b 0 1 1 0 2 0
+Dialogue: 3,0:00:22.94,0:00:23.80,Thin,,0,0,0,,{\pos(419,861)\fs28\1c&H613619&\fad(160,310)}。
+Dialogue: 1,0:00:21.07,0:00:23.80,Latin,,0,0,0,,{\pos(173,926)\fad(225,290)}AGA
+Dialogue: 1,0:00:21.17,0:00:23.80,Foot,,0,0,0,,{\pos(216,927)\1a&H36&\fad(150,290)}孤雏  ·  行人路里穿梭
+Dialogue: 1,0:00:21.25,0:00:23.80,Foot,,0,0,0,,{\pos(173,943)\1a&H4A&\fad(170,310)}《孤雏》  ·  词 林若宁  /  曲 AGA
+Dialogue: 1,0:00:30.21,0:00:30.48,Figure,,0,0,0,,{\pos(211,743)\1c&HBEBCBB&\p1\fad(75,140)}m 0 24 l 12 6 20 0 12 15 4 28
+Dialogue: 1,0:00:30.47,0:00:36.05,Figure,,0,0,0,,{\pos(165,800)\1c&HD2D6D9&\p1\fad(230,340)}m 0 53 b 23 40 51 9 72 0 b 64 12 48 30 23 45 b 13 50 6 52 0 53
+Dialogue: 1,0:00:30.11,0:00:33.74,Figure,,0,0,0,,{\pos(142,767)\1c&H773C14&\p1\fad(210,90)}m 15 0 b 23 0 30 7 30 15 b 30 23 23 30 15 30 b 7 30 0 23 0 15 b 0 7 7 0 15 0
+Dialogue: 1,0:00:33.60,0:00:36.05,Figure,,0,0,0,,{\pos(153,766)\1c&H773C14&\p1\fad(180,300)}m 2 0 l 8 0 b 9 0 10 1 10 3 l 10 130 b 10 132 9 133 8 133 l 2 133 b 1 133 0 132 0 130 l 0 3 b 0 1 1 0 2 0
+Dialogue: 3,0:00:35.01,0:00:36.05,Thin,,0,0,0,,{\pos(507,861)\fs28\1c&H613619&\fad(160,310)}。
+Dialogue: 1,0:00:33.69,0:00:36.05,Latin,,0,0,0,,{\pos(173,926)\fad(225,290)}AGA
+Dialogue: 1,0:00:33.79,0:00:36.05,Foot,,0,0,0,,{\pos(216,927)\1a&H36&\fad(150,290)}孤雏  ·  行人路里穿梭
+Dialogue: 1,0:00:33.87,0:00:36.05,Foot,,0,0,0,,{\pos(173,943)\1a&H4A&\fad(170,310)}《孤雏》  ·  词 林若宁  /  曲 AGA
+Dialogue: 1,0:00:43.00,0:00:43.27,Figure,,0,0,0,,{\pos(211,743)\1c&HBEBCBB&\p1\fad(75,140)}m 0 24 l 12 6 20 0 12 15 4 28
+Dialogue: 1,0:00:43.26,0:00:48.15,Figure,,0,0,0,,{\pos(165,800)\1c&HD2D6D9&\p1\fad(230,340)}m 0 53 b 23 40 51 9 72 0 b 64 12 48 30 23 45 b 13 50 6 52 0 53
+Dialogue: 1,0:00:42.90,0:00:46.18,Figure,,0,0,0,,{\pos(142,767)\1c&H773C14&\p1\fad(210,90)}m 15 0 b 23 0 30 7 30 15 b 30 23 23 30 15 30 b 7 30 0 23 0 15 b 0 7 7 0 15 0
+Dialogue: 1,0:00:46.06,0:00:48.15,Figure,,0,0,0,,{\pos(153,766)\1c&H773C14&\p1\fad(180,300)}m 2 0 l 8 0 b 9 0 10 1 10 3 l 10 130 b 10 132 9 133 8 133 l 2 133 b 1 133 0 132 0 130 l 0 3 b 0 1 1 0 2 0
+Dialogue: 3,0:00:47.53,0:00:48.15,Thin,,0,0,0,,{\pos(507,861)\fs28\1c&H613619&\fad(160,310)}。
+Dialogue: 1,0:00:46.14,0:00:48.15,Latin,,0,0,0,,{\pos(173,926)\fad(225,290)}AGA
+Dialogue: 1,0:00:46.24,0:00:48.15,Foot,,0,0,0,,{\pos(216,927)\1a&H36&\fad(150,290)}孤雏  ·  行人路里穿梭
+Dialogue: 1,0:00:46.32,0:00:48.15,Foot,,0,0,0,,{\pos(173,943)\1a&H4A&\fad(170,310)}《孤雏》  ·  词 林若宁  /  曲 AGA
+Dialogue: 1,0:00:54.16,0:00:54.43,Figure,,0,0,0,,{\pos(211,743)\1c&HBEBCBB&\p1\fad(75,140)}m 0 24 l 12 6 20 0 12 15 4 28
+Dialogue: 1,0:00:54.42,0:01:00.49,Figure,,0,0,0,,{\pos(165,800)\1c&HD2D6D9&\p1\fad(230,340)}m 0 53 b 23 40 51 9 72 0 b 64 12 48 30 23 45 b 13 50 6 52 0 53
+Dialogue: 1,0:00:54.06,0:00:58.22,Figure,,0,0,0,,{\pos(142,767)\1c&H773C14&\p1\fad(210,90)}m 15 0 b 23 0 30 7 30 15 b 30 23 23 30 15 30 b 7 30 0 23 0 15 b 0 7 7 0 15 0
+Dialogue: 1,0:00:58.10,0:01:00.49,Figure,,0,0,0,,{\pos(153,766)\1c&H773C14&\p1\fad(180,300)}m 2 0 l 8 0 b 9 0 10 1 10 3 l 10 130 b 10 132 9 133 8 133 l 2 133 b 1 133 0 132 0 130 l 0 3 b 0 1 1 0 2 0
+Dialogue: 3,0:00:59.42,0:01:00.49,Thin,,0,0,0,,{\pos(507,861)\fs28\1c&H613619&\fad(160,310)}。
+Dialogue: 1,0:00:58.18,0:01:00.49,Latin,,0,0,0,,{\pos(173,926)\fad(225,290)}AGA
+Dialogue: 1,0:00:58.28,0:01:00.49,Foot,,0,0,0,,{\pos(216,927)\1a&H36&\fad(150,290)}孤雏  ·  行人路里穿梭
+Dialogue: 1,0:00:58.36,0:01:00.49,Foot,,0,0,0,,{\pos(173,943)\1a&H4A&\fad(170,310)}《孤雏》  ·  词 林若宁  /  曲 AGA
+Dialogue: 1,0:01:07.53,0:01:07.80,Figure,,0,0,0,,{\pos(211,743)\1c&HBEBCBB&\p1\fad(75,140)}m 0 24 l 12 6 20 0 12 15 4 28
+Dialogue: 1,0:01:07.79,0:01:12.60,Figure,,0,0,0,,{\pos(165,800)\1c&HD2D6D9&\p1\fad(230,340)}m 0 53 b 23 40 51 9 72 0 b 64 12 48 30 23 45 b 13 50 6 52 0 53
+Dialogue: 1,0:01:07.43,0:01:10.54,Figure,,0,0,0,,{\pos(142,767)\1c&H773C14&\p1\fad(210,90)}m 15 0 b 23 0 30 7 30 15 b 30 23 23 30 15 30 b 7 30 0 23 0 15 b 0 7 7 0 15 0
+Dialogue: 1,0:01:10.41,0:01:12.60,Figure,,0,0,0,,{\pos(153,766)\1c&H773C14&\p1\fad(180,300)}m 2 0 l 8 0 b 9 0 10 1 10 3 l 10 130 b 10 132 9 133 8 133 l 2 133 b 1 133 0 132 0 130 l 0 3 b 0 1 1 0 2 0
+Dialogue: 3,0:01:11.86,0:01:12.60,Thin,,0,0,0,,{\pos(507,861)\fs28\1c&H613619&\fad(160,310)}。
+Dialogue: 1,0:01:10.50,0:01:12.60,Latin,,0,0,0,,{\pos(173,926)\fad(225,290)}AGA
+Dialogue: 1,0:01:10.60,0:01:12.60,Foot,,0,0,0,,{\pos(216,927)\1a&H36&\fad(150,290)}孤雏  ·  行人路里穿梭
+Dialogue: 1,0:01:10.68,0:01:12.60,Foot,,0,0,0,,{\pos(173,943)\1a&H4A&\fad(170,310)}《孤雏》  ·  词 林若宁  /  曲 AGA
+Dialogue: 1,0:00:12.85,0:00:18.63,Latin,,0,0,0,,{\pos(405,806)\fad(225,290)}AGA
+Dialogue: 1,0:00:12.95,0:00:18.63,Foot,,0,0,0,,{\pos(448,807)\1a&H36&\fad(150,290)}《孤雏》
+Dialogue: 1,0:00:13.03,0:00:18.63,Foot,,0,0,0,,{\pos(405,823)\1a&H4A&\fad(170,310)}《孤雏》  ·  词 林若宁  /  曲 AGA
+Dialogue: 1,0:00:12.63,0:00:18.63,Figure,,0,0,0,,{\pos(143,839)\1c&HFCFDFD&\p1\fad(360,300)}m 2 0 b 10 16 18 36 27 45 b 37 43 53 39 72 36 b 68 40 49 43 40 47 b 34 48 30 51 27 54 b 32 55 38 57 42 59 b 33 62 26 61 22 58 b 17 57 16 54 19 51 b 13 42 6 30 1 22 b -3 10 -3 3 2 0
+Dialogue: 1,0:00:14.84,0:00:18.63,Figure,,0,0,0,,{\pos(229,850)\1c&H773C14&\p1\fad(240,280)}m 2 0 l 8 0 b 9 0 10 1 10 3 l 10 40 b 10 42 9 43 8 43 l 2 43 b 1 43 0 42 0 40 l 0 3 b 0 1 1 0 2 0
+Dialogue: 1,0:00:15.17,0:00:18.63,Figure,,0,0,0,,{\pos(430,872)\1c&H773C14&\p1\fad(225,275)}m 0 31 b 13 29 25 36 37 34 b 43 26 49 9 55 0 b 58 9 53 21 49 32 b 44 39 40 41 33 39 b 25 36 13 33 0 34
+Dialogue: 1,0:00:24.17,0:00:28.08,Latin,,0,0,0,,{\pos(374,806)\fad(225,290)}AGA
+Dialogue: 1,0:00:24.27,0:00:28.08,Foot,,0,0,0,,{\pos(417,807)\1a&H36&\fad(150,290)}《孤雏》
+Dialogue: 1,0:00:24.35,0:00:28.08,Foot,,0,0,0,,{\pos(374,823)\1a&H4A&\fad(170,310)}《孤雏》  ·  词 林若宁  /  曲 AGA
+Dialogue: 1,0:00:23.95,0:00:28.08,Figure,,0,0,0,,{\pos(143,839)\1c&HFCFDFD&\p1\fad(360,300)}m 2 0 b 10 16 18 36 27 45 b 37 43 53 39 72 36 b 68 40 49 43 40 47 b 34 48 30 51 27 54 b 32 55 38 57 42 59 b 33 62 26 61 22 58 b 17 57 16 54 19 51 b 13 42 6 30 1 22 b -3 10 -3 3 2 0
+Dialogue: 1,0:00:25.42,0:00:28.08,Figure,,0,0,0,,{\pos(229,850)\1c&H773C14&\p1\fad(240,280)}m 2 0 l 8 0 b 9 0 10 1 10 3 l 10 40 b 10 42 9 43 8 43 l 2 43 b 1 43 0 42 0 40 l 0 3 b 0 1 1 0 2 0
+Dialogue: 1,0:00:25.75,0:00:28.08,Figure,,0,0,0,,{\pos(430,872)\1c&H773C14&\p1\fad(225,275)}m 0 31 b 13 29 25 36 37 34 b 43 26 49 9 55 0 b 58 9 53 21 49 32 b 44 39 40 41 33 39 b 25 36 13 33 0 34
+Dialogue: 1,0:00:36.41,0:00:42.50,Latin,,0,0,0,,{\pos(512,806)\fad(225,290)}AGA
+Dialogue: 1,0:00:36.51,0:00:42.50,Foot,,0,0,0,,{\pos(555,807)\1a&H36&\fad(150,290)}《孤雏》
+Dialogue: 1,0:00:36.59,0:00:42.50,Foot,,0,0,0,,{\pos(512,823)\1a&H4A&\fad(170,310)}《孤雏》  ·  词 林若宁  /  曲 AGA
+Dialogue: 1,0:00:36.19,0:00:42.50,Figure,,0,0,0,,{\pos(143,839)\1c&HFCFDFD&\p1\fad(360,300)}m 2 0 b 10 16 18 36 27 45 b 37 43 53 39 72 36 b 68 40 49 43 40 47 b 34 48 30 51 27 54 b 32 55 38 57 42 59 b 33 62 26 61 22 58 b 17 57 16 54 19 51 b 13 42 6 30 1 22 b -3 10 -3 3 2 0
+Dialogue: 1,0:00:38.80,0:00:42.50,Figure,,0,0,0,,{\pos(229,850)\1c&H773C14&\p1\fad(240,280)}m 2 0 l 8 0 b 9 0 10 1 10 3 l 10 40 b 10 42 9 43 8 43 l 2 43 b 1 43 0 42 0 40 l 0 3 b 0 1 1 0 2 0
+Dialogue: 1,0:00:39.13,0:00:42.50,Figure,,0,0,0,,{\pos(565,872)\1c&H773C14&\p1\fad(225,275)}m 0 31 b 13 29 25 36 37 34 b 43 26 49 9 55 0 b 58 9 53 21 49 32 b 44 39 40 41 33 39 b 25 36 13 33 0 34
+Dialogue: 1,0:00:48.46,0:00:54.01,Latin,,0,0,0,,{\pos(374,806)\fad(225,290)}AGA
+Dialogue: 1,0:00:48.56,0:00:54.01,Foot,,0,0,0,,{\pos(417,807)\1a&H36&\fad(150,290)}《孤雏》
+Dialogue: 1,0:00:48.64,0:00:54.01,Foot,,0,0,0,,{\pos(374,823)\1a&H4A&\fad(170,310)}《孤雏》  ·  词 林若宁  /  曲 AGA
+Dialogue: 1,0:00:48.24,0:00:54.01,Figure,,0,0,0,,{\pos(143,839)\1c&HFCFDFD&\p1\fad(360,300)}m 2 0 b 10 16 18 36 27 45 b 37 43 53 39 72 36 b 68 40 49 43 40 47 b 34 48 30 51 27 54 b 32 55 38 57 42 59 b 33 62 26 61 22 58 b 17 57 16 54 19 51 b 13 42 6 30 1 22 b -3 10 -3 3 2 0
+Dialogue: 1,0:00:49.72,0:00:54.01,Figure,,0,0,0,,{\pos(229,850)\1c&H773C14&\p1\fad(240,280)}m 2 0 l 8 0 b 9 0 10 1 10 3 l 10 40 b 10 42 9 43 8 43 l 2 43 b 1 43 0 42 0 40 l 0 3 b 0 1 1 0 2 0
+Dialogue: 1,0:00:50.05,0:00:54.01,Figure,,0,0,0,,{\pos(430,872)\1c&H773C14&\p1\fad(225,275)}m 0 31 b 13 29 25 36 37 34 b 43 26 49 9 55 0 b 58 9 53 21 49 32 b 44 39 40 41 33 39 b 25 36 13 33 0 34
+Dialogue: 1,0:01:00.87,0:01:07.11,Latin,,0,0,0,,{\pos(512,806)\fad(225,290)}AGA
+Dialogue: 1,0:01:00.97,0:01:07.11,Foot,,0,0,0,,{\pos(555,807)\1a&H36&\fad(150,290)}《孤雏》
+Dialogue: 1,0:01:01.05,0:01:07.11,Foot,,0,0,0,,{\pos(512,823)\1a&H4A&\fad(170,310)}《孤雏》  ·  词 林若宁  /  曲 AGA
+Dialogue: 1,0:01:00.65,0:01:07.11,Figure,,0,0,0,,{\pos(143,839)\1c&HFCFDFD&\p1\fad(360,300)}m 2 0 b 10 16 18 36 27 45 b 37 43 53 39 72 36 b 68 40 49 43 40 47 b 34 48 30 51 27 54 b 32 55 38 57 42 59 b 33 62 26 61 22 58 b 17 57 16 54 19 51 b 13 42 6 30 1 22 b -3 10 -3 3 2 0
+Dialogue: 1,0:01:03.19,0:01:07.11,Figure,,0,0,0,,{\pos(229,850)\1c&H773C14&\p1\fad(240,280)}m 2 0 l 8 0 b 9 0 10 1 10 3 l 10 40 b 10 42 9 43 8 43 l 2 43 b 1 43 0 42 0 40 l 0 3 b 0 1 1 0 2 0
+Dialogue: 1,0:01:03.52,0:01:07.11,Figure,,0,0,0,,{\pos(565,872)\1c&H773C14&\p1\fad(225,275)}m 0 31 b 13 29 25 36 37 34 b 43 26 49 9 55 0 b 58 9 53 21 49 32 b 44 39 40 41 33 39 b 25 36 13 33 0 34
+Dialogue: 1,0:01:12.94,0:01:17.16,Latin,,0,0,0,,{\pos(374,806)\fad(225,290)}AGA
+Dialogue: 1,0:01:13.04,0:01:17.16,Foot,,0,0,0,,{\pos(417,807)\1a&H36&\fad(150,290)}《孤雏》
+Dialogue: 1,0:01:13.12,0:01:17.16,Foot,,0,0,0,,{\pos(374,823)\1a&H4A&\fad(170,310)}《孤雏》  ·  词 林若宁  /  曲 AGA
+Dialogue: 1,0:01:12.72,0:01:17.16,Figure,,0,0,0,,{\pos(143,839)\1c&HFCFDFD&\p1\fad(360,300)}m 2 0 b 10 16 18 36 27 45 b 37 43 53 39 72 36 b 68 40 49 43 40 47 b 34 48 30 51 27 54 b 32 55 38 57 42 59 b 33 62 26 61 22 58 b 17 57 16 54 19 51 b 13 42 6 30 1 22 b -3 10 -3 3 2 0
+Dialogue: 1,0:01:13.72,0:01:17.16,Figure,,0,0,0,,{\pos(229,850)\1c&H773C14&\p1\fad(240,280)}m 2 0 l 8 0 b 9 0 10 1 10 3 l 10 40 b 10 42 9 43 8 43 l 2 43 b 1 43 0 42 0 40 l 0 3 b 0 1 1 0 2 0
+Dialogue: 1,0:01:14.05,0:01:17.16,Figure,,0,0,0,,{\pos(430,872)\1c&H773C14&\p1\fad(225,275)}m 0 31 b 13 29 25 36 37 34 b 43 26 49 9 55 0 b 58 9 53 21 49 32 b 44 39 40 41 33 39 b 25 36 13 33 0 34
+Dialogue: 4,0:00:06.82,0:00:12.54,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(227,814,203,798,0,375)\clip(195,666,236,762)\t(0,480,1.62,\clip(118,666,428,762)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(5210,5715,1,\alpha&HFF&\blur2.0)}见
+Dialogue: 5,0:00:06.82,0:00:12.54,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(227,814,203,798,0,375)\clip(195,762,236,801)\t(0,480,1.62,\clip(118,762,428,801)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(5210,5715,1,\alpha&HFF&\blur2.0)}见
+Dialogue: 6,0:00:06.82,0:00:12.54,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(227,814,203,798,0,375)\clip(195,801,236,863)\t(0,480,1.62,\clip(118,801,428,863)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(5210,5715,1,\alpha&HFF&\blur2.0)}见
+Dialogue: 4,0:00:06.74,0:00:12.54,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(318,827,294,811,0,375)\clip(286,666,327,762)\t(0,480,1.62,\clip(209,666,519,762)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(5290,5795,1,\alpha&HFF&\blur2.0)}你
+Dialogue: 5,0:00:06.74,0:00:12.54,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(318,827,294,811,0,375)\clip(286,762,327,801)\t(0,480,1.62,\clip(209,762,519,801)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(5290,5795,1,\alpha&HFF&\blur2.0)}你
+Dialogue: 6,0:00:06.74,0:00:12.54,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(318,827,294,811,0,375)\clip(286,801,327,863)\t(0,480,1.62,\clip(209,801,519,863)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(5290,5795,1,\alpha&HFF&\blur2.0)}你
+Dialogue: 3,0:00:07.59,0:00:12.54,Thin,,0,0,0,,{\pos(380,794)\fs34\fsp1\fad(320,340)}欢欣
+Dialogue: 2,0:00:09.07,0:00:12.54,Thin,,0,0,0,,{\pos(186,844)\fs47\fsp5\1c&HFCFDFD&\fad(350,350)}我会尽快
+Dialogue: 3,0:00:10.65,0:00:12.54,Thin,,0,0,0,,{\move(401,864,401,832,0,380)\fs49\fax-.06\frz9\fscx42\fscy44\alpha&HFF&\1c&H773C14&\blur2.7\t(0,430,0.7,\frz-12\fscx100\fscy100\alpha&H00&\blur0.5)\t(1530,1890,1,\alpha&HFF&)}抽
+Dialogue: 3,0:00:10.74,0:00:12.54,Thin,,0,0,0,,{\move(451,871,449,839,0,380)\fs49\fax-.06\frz36\fscx42\fscy44\alpha&HFF&\1c&HFCFDFD&\blur2.7\t(0,430,0.7,\frz15\fscx100\fscy100\alpha&H00&\blur0.5)\t(1440,1800,1,\alpha&HFF&)}身
+Dialogue: 4,0:00:19.14,0:00:23.80,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(227,814,203,798,0,375)\clip(195,666,236,762)\t(0,480,1.62,\clip(118,666,428,762)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(4160,4665,1,\alpha&HFF&\blur2.0)}今
+Dialogue: 5,0:00:19.14,0:00:23.80,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(227,814,203,798,0,375)\clip(195,762,236,801)\t(0,480,1.62,\clip(118,762,428,801)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(4160,4665,1,\alpha&HFF&\blur2.0)}今
+Dialogue: 6,0:00:19.14,0:00:23.80,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(227,814,203,798,0,375)\clip(195,801,236,863)\t(0,480,1.62,\clip(118,801,428,863)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(4160,4665,1,\alpha&HFF&\blur2.0)}今
+Dialogue: 4,0:00:19.06,0:00:23.80,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(318,827,294,811,0,375)\clip(286,666,327,762)\t(0,480,1.62,\clip(209,666,519,762)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(4240,4745,1,\alpha&HFF&\blur2.0)}晚
+Dialogue: 5,0:00:19.06,0:00:23.80,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(318,827,294,811,0,375)\clip(286,762,327,801)\t(0,480,1.62,\clip(209,762,519,801)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(4240,4745,1,\alpha&HFF&\blur2.0)}晚
+Dialogue: 6,0:00:19.06,0:00:23.80,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(318,827,294,811,0,375)\clip(286,801,327,863)\t(0,480,1.62,\clip(209,801,519,863)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(4240,4745,1,\alpha&HFF&\blur2.0)}晚
+Dialogue: 3,0:00:19.51,0:00:23.80,Thin,,0,0,0,,{\pos(380,794)\fs34\fsp1\fad(320,340)}自己
+Dialogue: 2,0:00:21.03,0:00:23.80,Thin,,0,0,0,,{\pos(186,844)\fs47\fsp13\1c&HFCFDFD&\fad(350,350)}哼一
+Dialogue: 3,0:00:22.60,0:00:23.80,Thin,,0,0,0,,{\move(313,864,313,832,0,380)\fs49\fax-.06\frz9\fscx42\fscy44\alpha&HFF&\1c&H773C14&\blur2.7\t(0,430,0.7,\frz-12\fscx100\fscy100\alpha&H00&\blur0.5)\t(840,1200,1,\alpha&HFF&)}句
+Dialogue: 3,0:00:22.69,0:00:23.80,Thin,,0,0,0,,{\move(363,871,361,839,0,380)\fs49\fax-.06\frz36\fscx42\fscy44\alpha&HFF&\1c&HFCFDFD&\blur2.7\t(0,430,0.7,\frz15\fscx100\fscy100\alpha&H00&\blur0.5)\t(750,1110,1,\alpha&HFF&)}歌
+Dialogue: 4,0:00:30.26,0:00:36.05,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(227,814,203,798,0,375)\clip(195,666,236,762)\t(0,480,1.62,\clip(118,666,428,762)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(5280,5785,1,\alpha&HFF&\blur2.0)}无
+Dialogue: 5,0:00:30.26,0:00:36.05,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(227,814,203,798,0,375)\clip(195,762,236,801)\t(0,480,1.62,\clip(118,762,428,801)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(5280,5785,1,\alpha&HFF&\blur2.0)}无
+Dialogue: 6,0:00:30.26,0:00:36.05,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(227,814,203,798,0,375)\clip(195,801,236,863)\t(0,480,1.62,\clip(118,801,428,863)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(5280,5785,1,\alpha&HFF&\blur2.0)}无
+Dialogue: 4,0:00:30.18,0:00:36.05,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(318,827,294,811,0,375)\clip(286,666,327,762)\t(0,480,1.62,\clip(209,666,519,762)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(5360,5865,1,\alpha&HFF&\blur2.0)}情
+Dialogue: 5,0:00:30.18,0:00:36.05,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(318,827,294,811,0,375)\clip(286,762,327,801)\t(0,480,1.62,\clip(209,762,519,801)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(5360,5865,1,\alpha&HFF&\blur2.0)}情
+Dialogue: 6,0:00:30.18,0:00:36.05,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(318,827,294,811,0,375)\clip(286,801,327,863)\t(0,480,1.62,\clip(209,801,519,863)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(5360,5865,1,\alpha&HFF&\blur2.0)}情
+Dialogue: 4,0:00:30.24,0:00:36.05,Head,,0,0,0,,{\an4\fs116\fax-.32\frz13\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(397,829,373,813,0,375)\clip(365,666,406,762)\t(0,480,1.62,\clip(288,666,598,762)\frz5\fscx100\fscy100\blur0.35\alpha&H00&)\t(5310,5815,1,\alpha&HFF&\blur2.0)}人
+Dialogue: 5,0:00:30.24,0:00:36.05,Head,,0,0,0,,{\an4\fs116\fax-.32\frz13\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(397,829,373,813,0,375)\clip(365,762,406,801)\t(0,480,1.62,\clip(288,762,598,801)\frz5\fscx100\fscy100\blur0.35\alpha&H00&)\t(5310,5815,1,\alpha&HFF&\blur2.0)}人
+Dialogue: 6,0:00:30.24,0:00:36.05,Head,,0,0,0,,{\an4\fs116\fax-.32\frz13\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(397,829,373,813,0,375)\clip(365,801,406,863)\t(0,480,1.62,\clip(288,801,598,863)\frz5\fscx100\fscy100\blur0.35\alpha&H00&)\t(5310,5815,1,\alpha&HFF&\blur2.0)}人
+Dialogue: 3,0:00:31.10,0:00:36.05,Thin,,0,0,0,,{\pos(458,794)\fs34\fsp1\fad(320,340)}做对孤雏
+Dialogue: 2,0:00:33.65,0:00:36.05,Thin,,0,0,0,,{\pos(186,844)\fs47\fsp5\1c&HFCFDFD&\fad(350,350)}暂时度过
+Dialogue: 3,0:00:34.67,0:00:36.05,Thin,,0,0,0,,{\move(401,864,401,832,0,380)\fs49\fax-.06\frz9\fscx42\fscy44\alpha&HFF&\1c&H773C14&\blur2.7\t(0,430,0.7,\frz-12\fscx100\fscy100\alpha&H00&\blur0.5)\t(1020,1380,1,\alpha&HFF&)}坎
+Dialogue: 3,0:00:34.76,0:00:36.05,Thin,,0,0,0,,{\move(451,871,449,839,0,380)\fs49\fax-.06\frz36\fscx42\fscy44\alpha&HFF&\1c&HFCFDFD&\blur2.7\t(0,430,0.7,\frz15\fscx100\fscy100\alpha&H00&\blur0.5)\t(930,1290,1,\alpha&HFF&)}坷
+Dialogue: 4,0:00:43.06,0:00:48.15,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(227,814,203,798,0,375)\clip(195,666,236,762)\t(0,480,1.62,\clip(118,666,428,762)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(4590,5095,1,\alpha&HFF&\blur2.0)}行
+Dialogue: 5,0:00:43.06,0:00:48.15,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(227,814,203,798,0,375)\clip(195,762,236,801)\t(0,480,1.62,\clip(118,762,428,801)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(4590,5095,1,\alpha&HFF&\blur2.0)}行
+Dialogue: 6,0:00:43.06,0:00:48.15,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(227,814,203,798,0,375)\clip(195,801,236,863)\t(0,480,1.62,\clip(118,801,428,863)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(4590,5095,1,\alpha&HFF&\blur2.0)}行
+Dialogue: 4,0:00:42.98,0:00:48.15,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(318,827,294,811,0,375)\clip(286,666,327,762)\t(0,480,1.62,\clip(209,666,519,762)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(4670,5175,1,\alpha&HFF&\blur2.0)}人
+Dialogue: 5,0:00:42.98,0:00:48.15,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(318,827,294,811,0,375)\clip(286,762,327,801)\t(0,480,1.62,\clip(209,762,519,801)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(4670,5175,1,\alpha&HFF&\blur2.0)}人
+Dialogue: 6,0:00:42.98,0:00:48.15,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(318,827,294,811,0,375)\clip(286,801,327,863)\t(0,480,1.62,\clip(209,801,519,863)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(4670,5175,1,\alpha&HFF&\blur2.0)}人
+Dialogue: 3,0:00:43.34,0:00:48.15,Thin,,0,0,0,,{\pos(380,794)\fs34\fsp1\fad(320,340)}路里穿梭
+Dialogue: 2,0:00:46.10,0:00:48.15,Thin,,0,0,0,,{\pos(186,844)\fs47\fsp5\1c&HFCFDFD&\fad(350,350)}在旁为你
+Dialogue: 3,0:00:47.19,0:00:48.15,Thin,,0,0,0,,{\move(401,864,401,832,0,380)\fs49\fax-.06\frz9\fscx42\fscy44\alpha&HFF&\1c&H773C14&\blur2.7\t(0,430,0.7,\frz-12\fscx100\fscy100\alpha&H00&\blur0.5)\t(600,960,1,\alpha&HFF&)}哼
+Dialogue: 3,0:00:47.28,0:00:48.15,Thin,,0,0,0,,{\move(451,871,449,839,0,380)\fs49\fax-.06\frz36\fscx42\fscy44\alpha&HFF&\1c&HFCFDFD&\blur2.7\t(0,430,0.7,\frz15\fscx100\fscy100\alpha&H00&\blur0.5)\t(510,870,1,\alpha&HFF&)}歌
+Dialogue: 4,0:00:54.22,0:01:00.49,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(227,814,203,798,0,375)\clip(195,666,236,762)\t(0,480,1.62,\clip(118,666,428,762)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(5770,6275,1,\alpha&HFF&\blur2.0)}无
+Dialogue: 5,0:00:54.22,0:01:00.49,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(227,814,203,798,0,375)\clip(195,762,236,801)\t(0,480,1.62,\clip(118,762,428,801)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(5770,6275,1,\alpha&HFF&\blur2.0)}无
+Dialogue: 6,0:00:54.22,0:01:00.49,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(227,814,203,798,0,375)\clip(195,801,236,863)\t(0,480,1.62,\clip(118,801,428,863)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(5770,6275,1,\alpha&HFF&\blur2.0)}无
+Dialogue: 4,0:00:54.14,0:01:00.49,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(318,827,294,811,0,375)\clip(286,666,327,762)\t(0,480,1.62,\clip(209,666,519,762)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(5850,6355,1,\alpha&HFF&\blur2.0)}人
+Dialogue: 5,0:00:54.14,0:01:00.49,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(318,827,294,811,0,375)\clip(286,762,327,801)\t(0,480,1.62,\clip(209,762,519,801)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(5850,6355,1,\alpha&HFF&\blur2.0)}人
+Dialogue: 6,0:00:54.14,0:01:00.49,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(318,827,294,811,0,375)\clip(286,801,327,863)\t(0,480,1.62,\clip(209,801,519,863)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(5850,6355,1,\alpha&HFF&\blur2.0)}人
+Dialogue: 4,0:00:54.18,0:01:00.49,Head,,0,0,0,,{\an4\fs116\fax-.32\frz13\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(397,829,373,813,0,375)\clip(365,666,406,762)\t(0,480,1.62,\clip(288,666,598,762)\frz5\fscx100\fscy100\blur0.35\alpha&H00&)\t(5800,6305,1,\alpha&HFF&\blur2.0)}时
+Dialogue: 5,0:00:54.18,0:01:00.49,Head,,0,0,0,,{\an4\fs116\fax-.32\frz13\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(397,829,373,813,0,375)\clip(365,762,406,801)\t(0,480,1.62,\clip(288,762,598,801)\frz5\fscx100\fscy100\blur0.35\alpha&H00&)\t(5800,6305,1,\alpha&HFF&\blur2.0)}时
+Dialogue: 6,0:00:54.18,0:01:00.49,Head,,0,0,0,,{\an4\fs116\fax-.32\frz13\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(397,829,373,813,0,375)\clip(365,801,406,863)\t(0,480,1.62,\clip(288,801,598,863)\frz5\fscx100\fscy100\blur0.35\alpha&H00&)\t(5800,6305,1,\alpha&HFF&\blur2.0)}时
+Dialogue: 3,0:00:55.68,0:01:00.49,Thin,,0,0,0,,{\pos(458,794)\fs34\fsp1\fad(320,340)}别理亲疏
+Dialogue: 2,0:00:58.14,0:01:00.49,Thin,,0,0,0,,{\pos(186,844)\fs47\fsp5\1c&HFCFDFD&\fad(350,350)}二人暂借
+Dialogue: 3,0:00:59.08,0:01:00.49,Thin,,0,0,0,,{\move(401,864,401,832,0,380)\fs49\fax-.06\frz9\fscx42\fscy44\alpha&HFF&\1c&H773C14&\blur2.7\t(0,430,0.7,\frz-12\fscx100\fscy100\alpha&H00&\blur0.5)\t(1050,1410,1,\alpha&HFF&)}星
+Dialogue: 3,0:00:59.17,0:01:00.49,Thin,,0,0,0,,{\move(451,871,449,839,0,380)\fs49\fax-.06\frz36\fscx42\fscy44\alpha&HFF&\1c&HFCFDFD&\blur2.7\t(0,430,0.7,\frz15\fscx100\fscy100\alpha&H00&\blur0.5)\t(960,1320,1,\alpha&HFF&)}火
+Dialogue: 4,0:01:07.59,0:01:12.60,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(227,814,203,798,0,375)\clip(195,666,236,762)\t(0,480,1.62,\clip(118,666,428,762)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(4510,5015,1,\alpha&HFF&\blur2.0)}若
+Dialogue: 5,0:01:07.59,0:01:12.60,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(227,814,203,798,0,375)\clip(195,762,236,801)\t(0,480,1.62,\clip(118,762,428,801)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(4510,5015,1,\alpha&HFF&\blur2.0)}若
+Dialogue: 6,0:01:07.59,0:01:12.60,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(227,814,203,798,0,375)\clip(195,801,236,863)\t(0,480,1.62,\clip(118,801,428,863)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(4510,5015,1,\alpha&HFF&\blur2.0)}若
+Dialogue: 4,0:01:07.51,0:01:12.60,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(318,827,294,811,0,375)\clip(286,666,327,762)\t(0,480,1.62,\clip(209,666,519,762)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(4590,5095,1,\alpha&HFF&\blur2.0)}平
+Dialogue: 5,0:01:07.51,0:01:12.60,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(318,827,294,811,0,375)\clip(286,762,327,801)\t(0,480,1.62,\clip(209,762,519,801)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(4590,5095,1,\alpha&HFF&\blur2.0)}平
+Dialogue: 6,0:01:07.51,0:01:12.60,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(318,827,294,811,0,375)\clip(286,801,327,863)\t(0,480,1.62,\clip(209,801,519,863)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(4590,5095,1,\alpha&HFF&\blur2.0)}平
+Dialogue: 4,0:01:07.56,0:01:12.60,Head,,0,0,0,,{\an4\fs116\fax-.32\frz13\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(397,829,373,813,0,375)\clip(365,666,406,762)\t(0,480,1.62,\clip(288,666,598,762)\frz5\fscx100\fscy100\blur0.35\alpha&H00&)\t(4540,5045,1,\alpha&HFF&\blur2.0)}复
+Dialogue: 5,0:01:07.56,0:01:12.60,Head,,0,0,0,,{\an4\fs116\fax-.32\frz13\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(397,829,373,813,0,375)\clip(365,762,406,801)\t(0,480,1.62,\clip(288,762,598,801)\frz5\fscx100\fscy100\blur0.35\alpha&H00&)\t(4540,5045,1,\alpha&HFF&\blur2.0)}复
+Dialogue: 6,0:01:07.56,0:01:12.60,Head,,0,0,0,,{\an4\fs116\fax-.32\frz13\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(397,829,373,813,0,375)\clip(365,801,406,863)\t(0,480,1.62,\clip(288,801,598,863)\frz5\fscx100\fscy100\blur0.35\alpha&H00&)\t(4540,5045,1,\alpha&HFF&\blur2.0)}复
+Dialogue: 3,0:01:07.80,0:01:12.60,Thin,,0,0,0,,{\pos(458,794)\fs34\fsp1\fad(320,340)}你风波
+Dialogue: 2,0:01:10.46,0:01:12.60,Thin,,0,0,0,,{\pos(186,844)\fs47\fsp5\1c&HFCFDFD&\fad(350,350)}便和睦似
+Dialogue: 3,0:01:11.52,0:01:12.60,Thin,,0,0,0,,{\move(401,864,401,832,0,380)\fs49\fax-.06\frz9\fscx42\fscy44\alpha&HFF&\1c&H773C14&\blur2.7\t(0,430,0.7,\frz-12\fscx100\fscy100\alpha&H00&\blur0.5)\t(720,1080,1,\alpha&HFF&)}当
+Dialogue: 3,0:01:11.61,0:01:12.60,Thin,,0,0,0,,{\move(451,871,449,839,0,380)\fs49\fax-.06\frz36\fscx42\fscy44\alpha&HFF&\1c&HFCFDFD&\blur2.7\t(0,430,0.7,\frz15\fscx100\fscy100\alpha&H00&\blur0.5)\t(630,990,1,\alpha&HFF&)}初
+Dialogue: 2,0:00:12.56,0:00:18.63,Thin,,0,0,0,,{\pos(178,792)\fs48\fsp6\1c&HFCFDFD&\fad(340,335)}维持在一
+Dialogue: 2,0:00:14.67,0:00:18.63,Thin,,0,0,0,,{\pos(260,851)\fs48\fsp0\1c&HFCFDFD&\fad(430,300)}公尺远近
+Dialogue: 2,0:00:23.88,0:00:28.08,Thin,,0,0,0,,{\pos(178,792)\fs48\fsp13\1c&HFCFDFD&\fad(340,335)}去替我
+Dialogue: 2,0:00:25.25,0:00:28.08,Thin,,0,0,0,,{\pos(260,851)\fs48\fsp0\1c&HFCFDFD&\fad(430,300)}自己悲悯
+Dialogue: 2,0:00:36.12,0:00:42.50,Thin,,0,0,0,,{\pos(178,792)\fs48\fsp-1\1c&HFCFDFD&\fad(340,335)}苦海中不至独处
+Dialogue: 2,0:00:38.63,0:00:42.50,Thin,,0,0,0,,{\pos(260,851)\fs48\fsp0\1c&HFCFDFD&\fad(430,300)}至少互相依赖过
+Dialogue: 2,0:00:48.17,0:00:54.01,Thin,,0,0,0,,{\pos(178,792)\fs48\fsp13\1c&HFCFDFD&\fad(340,335)}你永远
+Dialogue: 2,0:00:49.55,0:00:54.01,Thin,,0,0,0,,{\pos(260,851)\fs48\fsp0\1c&HFCFDFD&\fad(430,300)}并非一个
+Dialogue: 2,0:01:00.58,0:01:07.11,Thin,,0,0,0,,{\pos(178,792)\fs48\fsp-1\1c&HFCFDFD&\fad(340,335)}这分钟仿似伴侣
+Dialogue: 2,0:01:03.02,0:01:07.11,Thin,,0,0,0,,{\pos(260,851)\fs48\fsp0\1c&HFCFDFD&\fad(430,300)}至少并非孤独过
+Dialogue: 2,0:01:12.65,0:01:17.16,Thin,,0,0,0,,{\pos(178,792)\fs48\fsp13\1c&HFCFDFD&\fad(340,335)}你痛了
+Dialogue: 2,0:01:13.55,0:01:17.16,Thin,,0,0,0,,{\pos(260,851)\fs48\fsp0\1c&HFCFDFD&\fad(430,300)}先需要我
+Dialogue: 8,0:00:47.76,0:00:48.91,Line,,0,0,0,,{\pos(680.0,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(0,168,0.74,\alpha&H16&\blur0.45)\t(880,1052,1,\alpha&HFF&\blur3.4)}“
+Dialogue: 8,0:00:47.76,0:00:48.91,Line,,0,0,0,,{\pos(751.0,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(34,202,0.74,\alpha&H00&\blur0.45)\t(898,1070,1,\alpha&HFF&\blur3.4)}但
+Dialogue: 8,0:00:47.76,0:00:48.91,Line,,0,0,0,,{\pos(822.0,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(67,235,0.74,\alpha&H00&\blur0.45)\t(916,1088,1,\alpha&HFF&\blur3.4)}我
+Dialogue: 8,0:00:47.76,0:00:48.91,Line,,0,0,0,,{\pos(893.0,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(100,268,0.74,\alpha&H00&\blur0.45)\t(935,1107,1,\alpha&HFF&\blur3.4)}想
+Dialogue: 8,0:00:47.76,0:00:48.91,Line,,0,0,0,,{\pos(964.0,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(134,302,0.74,\alpha&H00&\blur0.45)\t(953,1125,1,\alpha&HFF&\blur3.4)}让
+Dialogue: 8,0:00:47.76,0:00:48.91,Line,,0,0,0,,{\pos(1035.0,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(168,336,0.74,\alpha&H00&\blur0.45)\t(971,1143,1,\alpha&HFF&\blur3.4)}你
+Dialogue: 8,0:00:47.76,0:00:48.91,Line,,0,0,0,,{\pos(1106.0,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(201,369,0.74,\alpha&H00&\blur0.45)\t(989,1150,1,\alpha&HFF&\blur3.4)}知
+Dialogue: 8,0:00:47.76,0:00:48.91,Line,,0,0,0,,{\pos(1177.0,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(234,402,0.74,\alpha&H00&\blur0.45)\t(1008,1150,1,\alpha&HFF&\blur3.4)}道
+Dialogue: 8,0:00:47.76,0:00:48.91,Line,,0,0,0,,{\pos(1248.0,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(268,436,0.74,\alpha&H16&\blur0.45)\t(1026,1150,1,\alpha&HFF&\blur3.4)}”
+Dialogue: 8,0:00:49.98,0:00:50.91,Line,,0,0,0,,{\pos(715.5,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(0,167,0.74,\alpha&H16&\blur0.45)\t(660,800,1,\alpha&HFF&\blur3.4)}“
+Dialogue: 8,0:00:49.98,0:00:50.91,Line,,0,0,0,,{\pos(786.5,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(38,205,0.74,\alpha&H00&\blur0.45)\t(681,821,1,\alpha&HFF&\blur3.4)}你
+Dialogue: 8,0:00:49.98,0:00:50.91,Line,,0,0,0,,{\pos(857.5,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(77,244,0.74,\alpha&H00&\blur0.45)\t(702,842,1,\alpha&HFF&\blur3.4)}不
+Dialogue: 8,0:00:49.98,0:00:50.91,Line,,0,0,0,,{\pos(928.5,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(115,282,0.74,\alpha&H00&\blur0.45)\t(722,862,1,\alpha&HFF&\blur3.4)}是
+Dialogue: 8,0:00:49.98,0:00:50.91,Line,,0,0,0,,{\pos(999.5,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(153,320,0.74,\alpha&H00&\blur0.45)\t(743,883,1,\alpha&HFF&\blur3.4)}一
+Dialogue: 8,0:00:49.98,0:00:50.91,Line,,0,0,0,,{\pos(1070.5,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(191,358,0.74,\alpha&H00&\blur0.45)\t(764,904,1,\alpha&HFF&\blur3.4)}个
+Dialogue: 8,0:00:49.98,0:00:50.91,Line,,0,0,0,,{\pos(1141.5,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(230,397,0.74,\alpha&H00&\blur0.45)\t(785,925,1,\alpha&HFF&\blur3.4)}人
+Dialogue: 8,0:00:49.98,0:00:50.91,Line,,0,0,0,,{\pos(1212.5,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(268,435,0.74,\alpha&H16&\blur0.45)\t(806,930,1,\alpha&HFF&\blur3.4)}”

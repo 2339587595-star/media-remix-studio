@@ -17,23 +17,26 @@
            deliver.active_work_minutes（首交累计实做分钟，扣除等待和暂停）。
 深度检查（逐段对照、候选、自查记录内容）由 check_delivery.py 负责，本脚本在 deliver 时调用它。
 """
-import hashlib, json, re, subprocess, sys, tempfile
+import hashlib, json, os, re, subprocess, sys, tempfile
 from datetime import datetime
 from pathlib import Path
 from check_delivery import REPAIR_ITEMS, key_slot_names, table_rows
 from version_records import record_delivery
 
-WS = Path('D:/Users/Lenovo/Documents/ChatGPT/自媒体')
+REPO = Path(__file__).resolve().parents[2]
+WS = Path(os.environ.get('MEDIA_REMIX_WORKSPACE', str(REPO)))
+DOCS_ROOT = Path(os.environ.get('MEDIA_REMIX_DOCS', str(REPO / 'docs')))
+KB_ROOT = Path(os.environ.get('MEDIA_REMIX_KB', str(DOCS_ROOT / 'methods')))
 CORE = [
-    Path('D:/Users/Lenovo/Documents/ChatGPT/自媒体/00_从这里开始.md'),
-    Path('E:/Knowledge/个人知识库/02-我的知识/影视剪辑/剪辑偏好与实际反馈.md'),
-    Path('D:/Users/Lenovo/Documents/ChatGPT/自媒体/禁用清单.md'),
-    Path('E:/Knowledge/个人知识库/02-我的知识/影视剪辑/必查坑点.md'),
+    DOCS_ROOT / '00_从这里开始.md',
+    KB_ROOT / '剪辑偏好与实际反馈.md',
+    DOCS_ROOT / '禁用清单.md',
+    KB_ROOT / '必查坑点.md',
 ]
-CHECK = WS / 'work/_工具/影视制作/check_delivery.py'
+CHECK = Path(__file__).resolve().parent / 'check_delivery.py'
 BOILER = ('已学习', '已阅读', '已检查', '参考了', '检查通过', '没有问题', '全部通过')
 STAGES = ('00_接单', '01_拆参考', '02_小样', '03_成片', '04_自查交付', '05_验收收尾')
-STAGE_DOCS = WS / 'SOP分阶段'
+STAGE_DOCS = DOCS_ROOT / 'SOP分阶段'
 
 
 def digest(p):

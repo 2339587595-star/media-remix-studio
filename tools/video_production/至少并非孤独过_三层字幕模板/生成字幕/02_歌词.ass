@@ -1,0 +1,100 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Head,Source Han Serif SC Heavy,126,&H00FEFEFD,&H000000FF,&HA5181A22,&HBB1C2128,0,0,0,0,100,100,0,0,1,0.35,.25,7,0,0,0,1
+Style: Thin,Microsoft YaHei Light,43,&H00F3F3EF,&H000000FF,&HA2152026,&H9A232731,0,0,0,0,100,100,1,0,1,.55,.6,7,0,0,0,1
+Style: Foot,Microsoft YaHei,12,&H00ECEEEC,&H000000FF,&HB02D3033,&HBA192128,0,0,0,0,100,100,.3,0,1,.25,.2,7,0,0,0,1
+Style: Latin,Baskerville Old Face,13,&H00F7F7F0,&H000000FF,&HB015181D,&HBA192128,0,0,0,0,100,100,1.2,0,1,.28,.3,7,0,0,0,1
+Style: Line,SimSun,63,&H00FFFFFF,&H000000FF,&H942C2526,&H77242325,-1,0,0,0,100,100,6,0,1,1.25,1.3,5,0,0,0,1
+Style: Figure,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 4,0:00:06.82,0:00:12.54,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(227,814,203,798,0,375)\clip(195,666,236,762)\t(0,480,1.62,\clip(118,666,428,762)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(5210,5715,1,\alpha&HFF&\blur2.0)}见
+Dialogue: 5,0:00:06.82,0:00:12.54,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(227,814,203,798,0,375)\clip(195,762,236,801)\t(0,480,1.62,\clip(118,762,428,801)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(5210,5715,1,\alpha&HFF&\blur2.0)}见
+Dialogue: 6,0:00:06.82,0:00:12.54,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(227,814,203,798,0,375)\clip(195,801,236,863)\t(0,480,1.62,\clip(118,801,428,863)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(5210,5715,1,\alpha&HFF&\blur2.0)}见
+Dialogue: 4,0:00:06.74,0:00:12.54,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(318,827,294,811,0,375)\clip(286,666,327,762)\t(0,480,1.62,\clip(209,666,519,762)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(5290,5795,1,\alpha&HFF&\blur2.0)}你
+Dialogue: 5,0:00:06.74,0:00:12.54,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(318,827,294,811,0,375)\clip(286,762,327,801)\t(0,480,1.62,\clip(209,762,519,801)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(5290,5795,1,\alpha&HFF&\blur2.0)}你
+Dialogue: 6,0:00:06.74,0:00:12.54,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(318,827,294,811,0,375)\clip(286,801,327,863)\t(0,480,1.62,\clip(209,801,519,863)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(5290,5795,1,\alpha&HFF&\blur2.0)}你
+Dialogue: 3,0:00:07.59,0:00:12.54,Thin,,0,0,0,,{\pos(380,794)\fs34\fsp1\fad(320,340)}欢欣
+Dialogue: 2,0:00:09.07,0:00:12.54,Thin,,0,0,0,,{\pos(186,844)\fs47\fsp5\1c&HFCFDFD&\fad(350,350)}我会尽快
+Dialogue: 3,0:00:10.65,0:00:12.54,Thin,,0,0,0,,{\move(401,864,401,832,0,380)\fs49\fax-.06\frz9\fscx42\fscy44\alpha&HFF&\1c&H773C14&\blur2.7\t(0,430,0.7,\frz-12\fscx100\fscy100\alpha&H00&\blur0.5)\t(1530,1890,1,\alpha&HFF&)}抽
+Dialogue: 3,0:00:10.74,0:00:12.54,Thin,,0,0,0,,{\move(451,871,449,839,0,380)\fs49\fax-.06\frz36\fscx42\fscy44\alpha&HFF&\1c&HFCFDFD&\blur2.7\t(0,430,0.7,\frz15\fscx100\fscy100\alpha&H00&\blur0.5)\t(1440,1800,1,\alpha&HFF&)}身
+Dialogue: 4,0:00:19.14,0:00:23.80,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(227,814,203,798,0,375)\clip(195,666,236,762)\t(0,480,1.62,\clip(118,666,428,762)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(4160,4665,1,\alpha&HFF&\blur2.0)}今
+Dialogue: 5,0:00:19.14,0:00:23.80,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(227,814,203,798,0,375)\clip(195,762,236,801)\t(0,480,1.62,\clip(118,762,428,801)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(4160,4665,1,\alpha&HFF&\blur2.0)}今
+Dialogue: 6,0:00:19.14,0:00:23.80,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(227,814,203,798,0,375)\clip(195,801,236,863)\t(0,480,1.62,\clip(118,801,428,863)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(4160,4665,1,\alpha&HFF&\blur2.0)}今
+Dialogue: 4,0:00:19.06,0:00:23.80,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(318,827,294,811,0,375)\clip(286,666,327,762)\t(0,480,1.62,\clip(209,666,519,762)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(4240,4745,1,\alpha&HFF&\blur2.0)}晚
+Dialogue: 5,0:00:19.06,0:00:23.80,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(318,827,294,811,0,375)\clip(286,762,327,801)\t(0,480,1.62,\clip(209,762,519,801)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(4240,4745,1,\alpha&HFF&\blur2.0)}晚
+Dialogue: 6,0:00:19.06,0:00:23.80,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(318,827,294,811,0,375)\clip(286,801,327,863)\t(0,480,1.62,\clip(209,801,519,863)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(4240,4745,1,\alpha&HFF&\blur2.0)}晚
+Dialogue: 3,0:00:19.51,0:00:23.80,Thin,,0,0,0,,{\pos(380,794)\fs34\fsp1\fad(320,340)}自己
+Dialogue: 2,0:00:21.03,0:00:23.80,Thin,,0,0,0,,{\pos(186,844)\fs47\fsp13\1c&HFCFDFD&\fad(350,350)}哼一
+Dialogue: 3,0:00:22.60,0:00:23.80,Thin,,0,0,0,,{\move(313,864,313,832,0,380)\fs49\fax-.06\frz9\fscx42\fscy44\alpha&HFF&\1c&H773C14&\blur2.7\t(0,430,0.7,\frz-12\fscx100\fscy100\alpha&H00&\blur0.5)\t(840,1200,1,\alpha&HFF&)}句
+Dialogue: 3,0:00:22.69,0:00:23.80,Thin,,0,0,0,,{\move(363,871,361,839,0,380)\fs49\fax-.06\frz36\fscx42\fscy44\alpha&HFF&\1c&HFCFDFD&\blur2.7\t(0,430,0.7,\frz15\fscx100\fscy100\alpha&H00&\blur0.5)\t(750,1110,1,\alpha&HFF&)}歌
+Dialogue: 4,0:00:30.26,0:00:36.05,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(227,814,203,798,0,375)\clip(195,666,236,762)\t(0,480,1.62,\clip(118,666,428,762)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(5280,5785,1,\alpha&HFF&\blur2.0)}无
+Dialogue: 5,0:00:30.26,0:00:36.05,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(227,814,203,798,0,375)\clip(195,762,236,801)\t(0,480,1.62,\clip(118,762,428,801)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(5280,5785,1,\alpha&HFF&\blur2.0)}无
+Dialogue: 6,0:00:30.26,0:00:36.05,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(227,814,203,798,0,375)\clip(195,801,236,863)\t(0,480,1.62,\clip(118,801,428,863)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(5280,5785,1,\alpha&HFF&\blur2.0)}无
+Dialogue: 4,0:00:30.18,0:00:36.05,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(318,827,294,811,0,375)\clip(286,666,327,762)\t(0,480,1.62,\clip(209,666,519,762)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(5360,5865,1,\alpha&HFF&\blur2.0)}情
+Dialogue: 5,0:00:30.18,0:00:36.05,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(318,827,294,811,0,375)\clip(286,762,327,801)\t(0,480,1.62,\clip(209,762,519,801)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(5360,5865,1,\alpha&HFF&\blur2.0)}情
+Dialogue: 6,0:00:30.18,0:00:36.05,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(318,827,294,811,0,375)\clip(286,801,327,863)\t(0,480,1.62,\clip(209,801,519,863)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(5360,5865,1,\alpha&HFF&\blur2.0)}情
+Dialogue: 4,0:00:30.24,0:00:36.05,Head,,0,0,0,,{\an4\fs116\fax-.32\frz13\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(397,829,373,813,0,375)\clip(365,666,406,762)\t(0,480,1.62,\clip(288,666,598,762)\frz5\fscx100\fscy100\blur0.35\alpha&H00&)\t(5310,5815,1,\alpha&HFF&\blur2.0)}人
+Dialogue: 5,0:00:30.24,0:00:36.05,Head,,0,0,0,,{\an4\fs116\fax-.32\frz13\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(397,829,373,813,0,375)\clip(365,762,406,801)\t(0,480,1.62,\clip(288,762,598,801)\frz5\fscx100\fscy100\blur0.35\alpha&H00&)\t(5310,5815,1,\alpha&HFF&\blur2.0)}人
+Dialogue: 6,0:00:30.24,0:00:36.05,Head,,0,0,0,,{\an4\fs116\fax-.32\frz13\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(397,829,373,813,0,375)\clip(365,801,406,863)\t(0,480,1.62,\clip(288,801,598,863)\frz5\fscx100\fscy100\blur0.35\alpha&H00&)\t(5310,5815,1,\alpha&HFF&\blur2.0)}人
+Dialogue: 3,0:00:31.10,0:00:36.05,Thin,,0,0,0,,{\pos(458,794)\fs34\fsp1\fad(320,340)}做对孤雏
+Dialogue: 2,0:00:33.65,0:00:36.05,Thin,,0,0,0,,{\pos(186,844)\fs47\fsp5\1c&HFCFDFD&\fad(350,350)}暂时度过
+Dialogue: 3,0:00:34.67,0:00:36.05,Thin,,0,0,0,,{\move(401,864,401,832,0,380)\fs49\fax-.06\frz9\fscx42\fscy44\alpha&HFF&\1c&H773C14&\blur2.7\t(0,430,0.7,\frz-12\fscx100\fscy100\alpha&H00&\blur0.5)\t(1020,1380,1,\alpha&HFF&)}坎
+Dialogue: 3,0:00:34.76,0:00:36.05,Thin,,0,0,0,,{\move(451,871,449,839,0,380)\fs49\fax-.06\frz36\fscx42\fscy44\alpha&HFF&\1c&HFCFDFD&\blur2.7\t(0,430,0.7,\frz15\fscx100\fscy100\alpha&H00&\blur0.5)\t(930,1290,1,\alpha&HFF&)}坷
+Dialogue: 4,0:00:43.06,0:00:48.15,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(227,814,203,798,0,375)\clip(195,666,236,762)\t(0,480,1.62,\clip(118,666,428,762)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(4590,5095,1,\alpha&HFF&\blur2.0)}行
+Dialogue: 5,0:00:43.06,0:00:48.15,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(227,814,203,798,0,375)\clip(195,762,236,801)\t(0,480,1.62,\clip(118,762,428,801)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(4590,5095,1,\alpha&HFF&\blur2.0)}行
+Dialogue: 6,0:00:43.06,0:00:48.15,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(227,814,203,798,0,375)\clip(195,801,236,863)\t(0,480,1.62,\clip(118,801,428,863)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(4590,5095,1,\alpha&HFF&\blur2.0)}行
+Dialogue: 4,0:00:42.98,0:00:48.15,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(318,827,294,811,0,375)\clip(286,666,327,762)\t(0,480,1.62,\clip(209,666,519,762)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(4670,5175,1,\alpha&HFF&\blur2.0)}人
+Dialogue: 5,0:00:42.98,0:00:48.15,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(318,827,294,811,0,375)\clip(286,762,327,801)\t(0,480,1.62,\clip(209,762,519,801)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(4670,5175,1,\alpha&HFF&\blur2.0)}人
+Dialogue: 6,0:00:42.98,0:00:48.15,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(318,827,294,811,0,375)\clip(286,801,327,863)\t(0,480,1.62,\clip(209,801,519,863)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(4670,5175,1,\alpha&HFF&\blur2.0)}人
+Dialogue: 3,0:00:43.34,0:00:48.15,Thin,,0,0,0,,{\pos(380,794)\fs34\fsp1\fad(320,340)}路里穿梭
+Dialogue: 2,0:00:46.10,0:00:48.15,Thin,,0,0,0,,{\pos(186,844)\fs47\fsp5\1c&HFCFDFD&\fad(350,350)}在旁为你
+Dialogue: 3,0:00:47.19,0:00:48.15,Thin,,0,0,0,,{\move(401,864,401,832,0,380)\fs49\fax-.06\frz9\fscx42\fscy44\alpha&HFF&\1c&H773C14&\blur2.7\t(0,430,0.7,\frz-12\fscx100\fscy100\alpha&H00&\blur0.5)\t(600,960,1,\alpha&HFF&)}哼
+Dialogue: 3,0:00:47.28,0:00:48.15,Thin,,0,0,0,,{\move(451,871,449,839,0,380)\fs49\fax-.06\frz36\fscx42\fscy44\alpha&HFF&\1c&HFCFDFD&\blur2.7\t(0,430,0.7,\frz15\fscx100\fscy100\alpha&H00&\blur0.5)\t(510,870,1,\alpha&HFF&)}歌
+Dialogue: 4,0:00:54.22,0:01:00.49,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(227,814,203,798,0,375)\clip(195,666,236,762)\t(0,480,1.62,\clip(118,666,428,762)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(5770,6275,1,\alpha&HFF&\blur2.0)}无
+Dialogue: 5,0:00:54.22,0:01:00.49,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(227,814,203,798,0,375)\clip(195,762,236,801)\t(0,480,1.62,\clip(118,762,428,801)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(5770,6275,1,\alpha&HFF&\blur2.0)}无
+Dialogue: 6,0:00:54.22,0:01:00.49,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(227,814,203,798,0,375)\clip(195,801,236,863)\t(0,480,1.62,\clip(118,801,428,863)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(5770,6275,1,\alpha&HFF&\blur2.0)}无
+Dialogue: 4,0:00:54.14,0:01:00.49,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(318,827,294,811,0,375)\clip(286,666,327,762)\t(0,480,1.62,\clip(209,666,519,762)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(5850,6355,1,\alpha&HFF&\blur2.0)}人
+Dialogue: 5,0:00:54.14,0:01:00.49,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(318,827,294,811,0,375)\clip(286,762,327,801)\t(0,480,1.62,\clip(209,762,519,801)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(5850,6355,1,\alpha&HFF&\blur2.0)}人
+Dialogue: 6,0:00:54.14,0:01:00.49,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(318,827,294,811,0,375)\clip(286,801,327,863)\t(0,480,1.62,\clip(209,801,519,863)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(5850,6355,1,\alpha&HFF&\blur2.0)}人
+Dialogue: 4,0:00:54.18,0:01:00.49,Head,,0,0,0,,{\an4\fs116\fax-.32\frz13\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(397,829,373,813,0,375)\clip(365,666,406,762)\t(0,480,1.62,\clip(288,666,598,762)\frz5\fscx100\fscy100\blur0.35\alpha&H00&)\t(5800,6305,1,\alpha&HFF&\blur2.0)}时
+Dialogue: 5,0:00:54.18,0:01:00.49,Head,,0,0,0,,{\an4\fs116\fax-.32\frz13\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(397,829,373,813,0,375)\clip(365,762,406,801)\t(0,480,1.62,\clip(288,762,598,801)\frz5\fscx100\fscy100\blur0.35\alpha&H00&)\t(5800,6305,1,\alpha&HFF&\blur2.0)}时
+Dialogue: 6,0:00:54.18,0:01:00.49,Head,,0,0,0,,{\an4\fs116\fax-.32\frz13\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(397,829,373,813,0,375)\clip(365,801,406,863)\t(0,480,1.62,\clip(288,801,598,863)\frz5\fscx100\fscy100\blur0.35\alpha&H00&)\t(5800,6305,1,\alpha&HFF&\blur2.0)}时
+Dialogue: 3,0:00:55.68,0:01:00.49,Thin,,0,0,0,,{\pos(458,794)\fs34\fsp1\fad(320,340)}别理亲疏
+Dialogue: 2,0:00:58.14,0:01:00.49,Thin,,0,0,0,,{\pos(186,844)\fs47\fsp5\1c&HFCFDFD&\fad(350,350)}二人暂借
+Dialogue: 3,0:00:59.08,0:01:00.49,Thin,,0,0,0,,{\move(401,864,401,832,0,380)\fs49\fax-.06\frz9\fscx42\fscy44\alpha&HFF&\1c&H773C14&\blur2.7\t(0,430,0.7,\frz-12\fscx100\fscy100\alpha&H00&\blur0.5)\t(1050,1410,1,\alpha&HFF&)}星
+Dialogue: 3,0:00:59.17,0:01:00.49,Thin,,0,0,0,,{\move(451,871,449,839,0,380)\fs49\fax-.06\frz36\fscx42\fscy44\alpha&HFF&\1c&HFCFDFD&\blur2.7\t(0,430,0.7,\frz15\fscx100\fscy100\alpha&H00&\blur0.5)\t(960,1320,1,\alpha&HFF&)}火
+Dialogue: 4,0:01:07.59,0:01:12.60,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(227,814,203,798,0,375)\clip(195,666,236,762)\t(0,480,1.62,\clip(118,666,428,762)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(4510,5015,1,\alpha&HFF&\blur2.0)}若
+Dialogue: 5,0:01:07.59,0:01:12.60,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(227,814,203,798,0,375)\clip(195,762,236,801)\t(0,480,1.62,\clip(118,762,428,801)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(4510,5015,1,\alpha&HFF&\blur2.0)}若
+Dialogue: 6,0:01:07.59,0:01:12.60,Head,,0,0,0,,{\an4\fs163\fax-.32\frz15\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(227,814,203,798,0,375)\clip(195,801,236,863)\t(0,480,1.62,\clip(118,801,428,863)\frz7\fscx100\fscy100\blur0.35\alpha&H00&)\t(4510,5015,1,\alpha&HFF&\blur2.0)}若
+Dialogue: 4,0:01:07.51,0:01:12.60,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(318,827,294,811,0,375)\clip(286,666,327,762)\t(0,480,1.62,\clip(209,666,519,762)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(4590,5095,1,\alpha&HFF&\blur2.0)}平
+Dialogue: 5,0:01:07.51,0:01:12.60,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(318,827,294,811,0,375)\clip(286,762,327,801)\t(0,480,1.62,\clip(209,762,519,801)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(4590,5095,1,\alpha&HFF&\blur2.0)}平
+Dialogue: 6,0:01:07.51,0:01:12.60,Head,,0,0,0,,{\an4\fs119\fax-.32\frz16\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(318,827,294,811,0,375)\clip(286,801,327,863)\t(0,480,1.62,\clip(209,801,519,863)\frz8\fscx100\fscy100\blur0.35\alpha&H00&)\t(4590,5095,1,\alpha&HFF&\blur2.0)}平
+Dialogue: 4,0:01:07.56,0:01:12.60,Head,,0,0,0,,{\an4\fs116\fax-.32\frz13\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HFCFDFD&\move(397,829,373,813,0,375)\clip(365,666,406,762)\t(0,480,1.62,\clip(288,666,598,762)\frz5\fscx100\fscy100\blur0.35\alpha&H00&)\t(4540,5045,1,\alpha&HFF&\blur2.0)}复
+Dialogue: 5,0:01:07.56,0:01:12.60,Head,,0,0,0,,{\an4\fs116\fax-.32\frz13\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HEAEFEE&\move(397,829,373,813,0,375)\clip(365,762,406,801)\t(0,480,1.62,\clip(288,762,598,801)\frz5\fscx100\fscy100\blur0.35\alpha&H00&)\t(4540,5045,1,\alpha&HFF&\blur2.0)}复
+Dialogue: 6,0:01:07.56,0:01:12.60,Head,,0,0,0,,{\an4\fs116\fax-.32\frz13\fscx72\fscy84\blur2.6\bord0\shad0\alpha&HFF&\1c&HC5CACB&\move(397,829,373,813,0,375)\clip(365,801,406,863)\t(0,480,1.62,\clip(288,801,598,863)\frz5\fscx100\fscy100\blur0.35\alpha&H00&)\t(4540,5045,1,\alpha&HFF&\blur2.0)}复
+Dialogue: 3,0:01:07.80,0:01:12.60,Thin,,0,0,0,,{\pos(458,794)\fs34\fsp1\fad(320,340)}你风波
+Dialogue: 2,0:01:10.46,0:01:12.60,Thin,,0,0,0,,{\pos(186,844)\fs47\fsp5\1c&HFCFDFD&\fad(350,350)}便和睦似
+Dialogue: 3,0:01:11.52,0:01:12.60,Thin,,0,0,0,,{\move(401,864,401,832,0,380)\fs49\fax-.06\frz9\fscx42\fscy44\alpha&HFF&\1c&H773C14&\blur2.7\t(0,430,0.7,\frz-12\fscx100\fscy100\alpha&H00&\blur0.5)\t(720,1080,1,\alpha&HFF&)}当
+Dialogue: 3,0:01:11.61,0:01:12.60,Thin,,0,0,0,,{\move(451,871,449,839,0,380)\fs49\fax-.06\frz36\fscx42\fscy44\alpha&HFF&\1c&HFCFDFD&\blur2.7\t(0,430,0.7,\frz15\fscx100\fscy100\alpha&H00&\blur0.5)\t(630,990,1,\alpha&HFF&)}初
+Dialogue: 2,0:00:12.56,0:00:18.63,Thin,,0,0,0,,{\pos(178,792)\fs48\fsp6\1c&HFCFDFD&\fad(340,335)}维持在一
+Dialogue: 2,0:00:14.67,0:00:18.63,Thin,,0,0,0,,{\pos(260,851)\fs48\fsp0\1c&HFCFDFD&\fad(430,300)}公尺远近
+Dialogue: 2,0:00:23.88,0:00:28.08,Thin,,0,0,0,,{\pos(178,792)\fs48\fsp13\1c&HFCFDFD&\fad(340,335)}去替我
+Dialogue: 2,0:00:25.25,0:00:28.08,Thin,,0,0,0,,{\pos(260,851)\fs48\fsp0\1c&HFCFDFD&\fad(430,300)}自己悲悯
+Dialogue: 2,0:00:36.12,0:00:42.50,Thin,,0,0,0,,{\pos(178,792)\fs48\fsp-1\1c&HFCFDFD&\fad(340,335)}苦海中不至独处
+Dialogue: 2,0:00:38.63,0:00:42.50,Thin,,0,0,0,,{\pos(260,851)\fs48\fsp0\1c&HFCFDFD&\fad(430,300)}至少互相依赖过
+Dialogue: 2,0:00:48.17,0:00:54.01,Thin,,0,0,0,,{\pos(178,792)\fs48\fsp13\1c&HFCFDFD&\fad(340,335)}你永远
+Dialogue: 2,0:00:49.55,0:00:54.01,Thin,,0,0,0,,{\pos(260,851)\fs48\fsp0\1c&HFCFDFD&\fad(430,300)}并非一个
+Dialogue: 2,0:01:00.58,0:01:07.11,Thin,,0,0,0,,{\pos(178,792)\fs48\fsp-1\1c&HFCFDFD&\fad(340,335)}这分钟仿似伴侣
+Dialogue: 2,0:01:03.02,0:01:07.11,Thin,,0,0,0,,{\pos(260,851)\fs48\fsp0\1c&HFCFDFD&\fad(430,300)}至少并非孤独过
+Dialogue: 2,0:01:12.65,0:01:17.16,Thin,,0,0,0,,{\pos(178,792)\fs48\fsp13\1c&HFCFDFD&\fad(340,335)}你痛了
+Dialogue: 2,0:01:13.55,0:01:17.16,Thin,,0,0,0,,{\pos(260,851)\fs48\fsp0\1c&HFCFDFD&\fad(430,300)}先需要我

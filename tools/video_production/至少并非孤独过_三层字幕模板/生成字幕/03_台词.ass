@@ -1,0 +1,36 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Head,Source Han Serif SC Heavy,126,&H00FEFEFD,&H000000FF,&HA5181A22,&HBB1C2128,0,0,0,0,100,100,0,0,1,0.35,.25,7,0,0,0,1
+Style: Thin,Microsoft YaHei Light,43,&H00F3F3EF,&H000000FF,&HA2152026,&H9A232731,0,0,0,0,100,100,1,0,1,.55,.6,7,0,0,0,1
+Style: Foot,Microsoft YaHei,12,&H00ECEEEC,&H000000FF,&HB02D3033,&HBA192128,0,0,0,0,100,100,.3,0,1,.25,.2,7,0,0,0,1
+Style: Latin,Baskerville Old Face,13,&H00F7F7F0,&H000000FF,&HB015181D,&HBA192128,0,0,0,0,100,100,1.2,0,1,.28,.3,7,0,0,0,1
+Style: Line,SimSun,63,&H00FFFFFF,&H000000FF,&H942C2526,&H77242325,-1,0,0,0,100,100,6,0,1,1.25,1.3,5,0,0,0,1
+Style: Figure,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 8,0:00:47.76,0:00:48.91,Line,,0,0,0,,{\pos(680.0,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(0,168,0.74,\alpha&H16&\blur0.45)\t(880,1052,1,\alpha&HFF&\blur3.4)}“
+Dialogue: 8,0:00:47.76,0:00:48.91,Line,,0,0,0,,{\pos(751.0,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(34,202,0.74,\alpha&H00&\blur0.45)\t(898,1070,1,\alpha&HFF&\blur3.4)}但
+Dialogue: 8,0:00:47.76,0:00:48.91,Line,,0,0,0,,{\pos(822.0,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(67,235,0.74,\alpha&H00&\blur0.45)\t(916,1088,1,\alpha&HFF&\blur3.4)}我
+Dialogue: 8,0:00:47.76,0:00:48.91,Line,,0,0,0,,{\pos(893.0,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(100,268,0.74,\alpha&H00&\blur0.45)\t(935,1107,1,\alpha&HFF&\blur3.4)}想
+Dialogue: 8,0:00:47.76,0:00:48.91,Line,,0,0,0,,{\pos(964.0,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(134,302,0.74,\alpha&H00&\blur0.45)\t(953,1125,1,\alpha&HFF&\blur3.4)}让
+Dialogue: 8,0:00:47.76,0:00:48.91,Line,,0,0,0,,{\pos(1035.0,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(168,336,0.74,\alpha&H00&\blur0.45)\t(971,1143,1,\alpha&HFF&\blur3.4)}你
+Dialogue: 8,0:00:47.76,0:00:48.91,Line,,0,0,0,,{\pos(1106.0,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(201,369,0.74,\alpha&H00&\blur0.45)\t(989,1150,1,\alpha&HFF&\blur3.4)}知
+Dialogue: 8,0:00:47.76,0:00:48.91,Line,,0,0,0,,{\pos(1177.0,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(234,402,0.74,\alpha&H00&\blur0.45)\t(1008,1150,1,\alpha&HFF&\blur3.4)}道
+Dialogue: 8,0:00:47.76,0:00:48.91,Line,,0,0,0,,{\pos(1248.0,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(268,436,0.74,\alpha&H16&\blur0.45)\t(1026,1150,1,\alpha&HFF&\blur3.4)}”
+Dialogue: 8,0:00:49.98,0:00:50.91,Line,,0,0,0,,{\pos(715.5,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(0,167,0.74,\alpha&H16&\blur0.45)\t(660,800,1,\alpha&HFF&\blur3.4)}“
+Dialogue: 8,0:00:49.98,0:00:50.91,Line,,0,0,0,,{\pos(786.5,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(38,205,0.74,\alpha&H00&\blur0.45)\t(681,821,1,\alpha&HFF&\blur3.4)}你
+Dialogue: 8,0:00:49.98,0:00:50.91,Line,,0,0,0,,{\pos(857.5,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(77,244,0.74,\alpha&H00&\blur0.45)\t(702,842,1,\alpha&HFF&\blur3.4)}不
+Dialogue: 8,0:00:49.98,0:00:50.91,Line,,0,0,0,,{\pos(928.5,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(115,282,0.74,\alpha&H00&\blur0.45)\t(722,862,1,\alpha&HFF&\blur3.4)}是
+Dialogue: 8,0:00:49.98,0:00:50.91,Line,,0,0,0,,{\pos(999.5,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(153,320,0.74,\alpha&H00&\blur0.45)\t(743,883,1,\alpha&HFF&\blur3.4)}一
+Dialogue: 8,0:00:49.98,0:00:50.91,Line,,0,0,0,,{\pos(1070.5,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(191,358,0.74,\alpha&H00&\blur0.45)\t(764,904,1,\alpha&HFF&\blur3.4)}个
+Dialogue: 8,0:00:49.98,0:00:50.91,Line,,0,0,0,,{\pos(1141.5,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(230,397,0.74,\alpha&H00&\blur0.45)\t(785,925,1,\alpha&HFF&\blur3.4)}人
+Dialogue: 8,0:00:49.98,0:00:50.91,Line,,0,0,0,,{\pos(1212.5,969)\fax-.18\frz1.6\blur6.3\alpha&HFF&\t(268,435,0.74,\alpha&H16&\blur0.45)\t(806,930,1,\alpha&HFF&\blur3.4)}”
