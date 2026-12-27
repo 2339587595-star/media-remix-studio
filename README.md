@@ -5,7 +5,19 @@
 
 这里没有水文、没有玩具 Demo、也没有盲目吹牛。仓库里每一份 SOP、每一行 Python 脚本、每一个本地应用，都是在真实高频出片、反复踩坑与严苛验收里逼出来的实战武器。
 
-*(注：本仓库仅包含纯源码、自动化工具脚本与核心工作流文档；原剧素材、成片视频、AI 模型权重、虚拟环境及个人账号凭据均已彻底剥离。)*
+*(注：本仓库仅包含纯源码、自动化工具脚本与核心工作流文档；原剧素材、AI 模型权重、虚拟环境及个人账号凭据均已彻底剥离。精选成片案例统一托管在 [GitHub Releases](https://github.com/2339587595-star/media-remix-studio/releases/tag/v1.0-showcase)，不污染 Git 代码历史。)*
+
+---
+
+## 实战成片案例（Showcase）
+
+空口无凭，直接看这套管线跑出来的 3 支不同类型代表成片（经人工筛选定稿，点击直链查看/下载，或在 [Release 页面](https://github.com/2339587595-star/media-remix-studio/releases/tag/v1.0-showcase) 统一浏览）：
+
+| 类型 | 剧集 | 作品名 | 亮点说明 | 云端直链 |
+|---|---|---|---|---|
+| **硬核抠像与破画特效** | 《背着善宰跑》 | 六镜发丝破画接力 A03 | RVM 发丝级人像抠像 + 连续破画接力转场（12.1 MB） | [下载 / 观看 MP4](https://github.com/2339587595-star/media-remix-studio/releases/download/v1.0-showcase/01_lovely-runner_rvm-hair-breakout-a03.mp4) |
+| **HTML 叙事与转场美学** | 《兰香如故》 | 镜中岁月·故人渐远 HTML v04 | HTML 动态版式渲染 + 空座顺接庭院的故人叙事（8.6 MB） | [下载 / 观看 MP4](https://github.com/2339587595-star/media-remix-studio/releases/download/v1.0-showcase/02_lanxiang-rugu_mirror-of-years-html-v04.mp4) |
+| **两分钟长篇跨集史诗** | 《眼泪女王》 | 你最可惜了·全季跨集虐甜对照史诗长剪 | 128 秒长弧线跨集情绪对照与节奏编排（37.5 MB） | [下载 / 观看 MP4](https://github.com/2339587595-star/media-remix-studio/releases/download/v1.0-showcase/03_queen-of-tears_epic-128s-cross-episode.mp4) |
 
 ---
 
