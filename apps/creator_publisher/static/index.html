@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>小鸦发片台 · 本机连接</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body><main>
+<header><span>爱看剧的小鸦</span><h1>本机发片台</h1><p>扫码连接账号，审核视频、封面和文案，到时自动上传发布。电脑开机联网、服务运行时，定时队列会持续执行。</p></header>
+<div id="notice" role="status"></div>
+<section class="connections">
+<article><h2>视频号 <small id="wxStatus">尚未连接</small></h2><p>用微信扫码一次，登录状态加密保存在本机。后续任务自动复用；过期后再扫码。</p><button id="wxLogin" type="button">微信扫码连接</button><p id="wxMessage"></p><img id="wxQr" class="qrcode" alt="视频号登录二维码" hidden></article>
+<article><h2>抖音 <small id="dyStatus">尚未连接</small></h2><p>用抖音 App 扫码连接，无需创建开发者应用。出现本人验证时会停止该任务并提示你处理。</p><button id="dyLogin" type="button">抖音扫码连接</button><p id="dyMessage"></p><img id="dyQr" class="qrcode" alt="抖音登录二维码" hidden></article>
+</section>
+<section><h2>准备新作品</h2><p>原文件保留。选择已带“戏文说”等标题字的封面；活动默认不参加。</p>
+<form id="jobForm"><div class="row"><label>平台<select name="platform"><option value="wx">视频号</option><option value="dy">抖音</option></select></label><label>合集（留空则不添加）<input name="collection" value="兰香如故"></label></div>
+<label>本机视频完整路径<input name="video" placeholder="D:\…\成片.mp4" required></label><label>本机封面完整路径<input name="cover" placeholder="D:\…\封面.png" required></label><label>标题<input name="title" required></label><label>作品说明与话题<textarea name="description" rows="5" required></textarea></label><button>保存到待发布队列</button></form></section>
+<section><div class="heading"><h2>发布队列</h2><button id="refresh" class="secondary">刷新状态</button></div><p>先审核本机发布包，执行时自动上传和填写。平台接收后仍需审核；结果不明时停止，不自动重发。</p><div id="jobs"></div></section>
+<footer>只在本机运行 · 凭证由当前 Windows 用户加密保存 · 关闭服务会暂停定时执行</footer>
+</main></body></html>

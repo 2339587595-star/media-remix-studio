@@ -1,0 +1,14 @@
+{
+  "name": "bgm-audition",
+  "version": "0.1.0",
+  "description": "yt-dlp本地配乐查找与试听",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "BGM本地试听",
+    "shortDescription": "B站与YouTube找歌、下载、直接试听",
+    "defaultPrompt": [
+      "找几首宏大递进纯音乐，下载后直接在聊天里让我听。"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "creator_publisher": {
+      "command": "C:/Users/39516/AppData/Local/Programs/Python/Python313/python.exe",
+      "args": ["${PLUGIN_ROOT}/server/mcp_server.py"],
+      "env": {
+        "PYTHONIOENCODING": "utf-8",
+        "CREATOR_PUBLISHER_ROOT": "D:/Users/Lenovo/Documents/ChatGPT/自媒体/apps/creator_publisher"
+      }
+    }
+  }
+}

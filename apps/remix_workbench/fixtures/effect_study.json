@@ -1,0 +1,220 @@
+{
+  "schema": 1,
+  "study_thread": "01a139e8-be52-7ac0-ad7a-4b9a85be006a",
+  "study_dir": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\outputs\\特效学习_20261014",
+  "sample": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\outputs\\特效学习_20261014\\ChatCut_两种基础特效_原生实验_v02.mp4",
+  "processors": [
+    {
+      "id": "color-reveal",
+      "name": "黑白转彩色",
+      "tutorial": "7484922072821550393",
+      "use": "回忆进入现实、压抑转向希望；变化落在情绪转折或音乐重音。",
+      "limit": "仅实现黑白转彩色拉幕，不包含教程其余三个蒙版玩法。",
+      "properties": [
+        {
+          "key": "edgeLine",
+          "label": "显示边界细线",
+          "type": "boolean",
+          "defaultValue": true
+        }
+      ],
+      "path": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\apps\\remix_workbench\\effects\\color-reveal\\effect.html",
+      "status": "基础实现已原生导出",
+      "original_source": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\work\\effect-study-20261014\\effects\\color-reveal\\effect.html",
+      "original_sha256": "8c391635d0a3154d981ab879c810415cc5dc29e56945b1aac8a39a52edab4335",
+      "study_project": "4587b5c6-284a-4b5c-8c4b-aa3b3c76db56"
+    },
+    {
+      "id": "water-reflection",
+      "name": "水中倒影",
+      "tutorial": "7500879385257233716",
+      "use": "梦境、思念、离别的视觉隐喻；先确认人物缩小后的构图仍成立。",
+      "limit": "单输入倒影与水波，未实现教程中的多图轮播。",
+      "properties": [
+        {
+          "key": "ripplePixels",
+          "label": "水波幅度",
+          "type": "number",
+          "defaultValue": 4,
+          "min": 0,
+          "max": 20,
+          "step": 1
+        }
+      ],
+      "path": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\apps\\remix_workbench\\effects\\water-reflection\\effect.html",
+      "status": "基础实现已原生导出",
+      "original_source": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\work\\effect-study-20261014\\effects\\water-reflection\\effect.html",
+      "original_sha256": "bf1e50d48fca9340e9f71d0aae8ff80dd083521ad90517c2ff2a807f8cf719e9",
+      "study_project": "4587b5c6-284a-4b5c-8c4b-aa3b3c76db56"
+    }
+  ],
+  "tutorials": [
+    {
+      "id": "7518720929557679375",
+      "effect": "分屏卡点百叶窗",
+      "difficulty": "中",
+      "author": "大鹅剪辑",
+      "source": "https://www.douyin.com/video/7518720929557679375",
+      "steps": "用六条竖向蒙版分条，复制对齐视频，分条起点错开约5帧，并按节奏安排进入和退出。",
+      "chatcutRoute": "六层裁切＋错位时间；或自定义 pixel transition，按条裁切两路实时输入。",
+      "pitfall": "条数、间隔和方向做成参数；开头与结尾须回到完整画面。",
+      "replicationStatus": "未逐条实测",
+      "path": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\outputs\\特效学习_20261014\\media\\7518720929557679375.mp4",
+      "still": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\outputs\\特效学习_20261014\\frames\\7518720929557679375.jpg"
+    },
+    {
+      "id": "7582228334789020943",
+      "effect": "旋转分屏",
+      "difficulty": "中",
+      "author": "虹月剪辑教程",
+      "source": "https://www.douyin.com/video/7582228334789020943",
+      "steps": "两层画面叠放，旋转线性蒙版；教程可见多圈角度和按拍关键帧，之后叠加年份素材。",
+      "chatcutRoute": "双输入 HTML transition 按时间旋转裁切面；数字层可另做文字。",
+      "pitfall": "裁切面要足够大以覆盖角落；多圈旋转不能只把角度模360后做短路径插值。",
+      "replicationStatus": "未逐条实测",
+      "path": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\outputs\\特效学习_20261014\\media\\7582228334789020943.mp4",
+      "still": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\outputs\\特效学习_20261014\\frames\\7582228334789020943.jpg"
+    },
+    {
+      "id": "7100319922378607910",
+      "effect": "上下分屏",
+      "difficulty": "低",
+      "author": "博学",
+      "source": "https://www.douyin.com/video/7100319922378607910",
+      "steps": "复制画面，移动主体；上下各一层用线性蒙版裁分，外侧铺同源模糊背景。",
+      "chatcutRoute": "双轨视频＋线性蒙版；人物位置按镜头调整。",
+      "pitfall": "适用于双人对照、同场景前后对照；不能遮掉人物脸。",
+      "replicationStatus": "未逐条实测",
+      "path": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\outputs\\特效学习_20261014\\media\\7100319922378607910.mp4",
+      "still": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\outputs\\特效学习_20261014\\frames\\7100319922378607910.jpg"
+    },
+    {
+      "id": "7484922072821550393",
+      "effect": "蒙版与关键帧四种玩法",
+      "difficulty": "低",
+      "author": "静思",
+      "source": "https://www.douyin.com/video/7484922072821550393",
+      "steps": "同一视频复制对齐，先做黑白层，再用移动线性蒙版露出彩色；后段还示范透明层和圆形蒙版移动。",
+      "chatcutRoute": "原生蒙版，或确定性 HTML 单输入效果；已验证黑白转彩色这一项。",
+      "pitfall": "每一层源时间必须对齐；固定预设位置不足以适配所有人物。",
+      "replicationStatus": "黑白转彩色基础已原生实测",
+      "path": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\outputs\\特效学习_20261014\\media\\7484922072821550393.mp4",
+      "still": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\outputs\\特效学习_20261014\\frames\\7484922072821550393.jpg"
+    },
+    {
+      "id": "7126545039869742375",
+      "effect": "发光字体",
+      "difficulty": "低",
+      "author": "橘子先生（剪辑）",
+      "source": "https://www.douyin.com/video/7126545039869742375",
+      "steps": "在黑底制作文字，作为叠加素材放到画面上；教程画面可见混合模式与特效作用对象设置。",
+      "chatcutRoute": "文字或 MG 图层＋描边/辉光；原教程的具体发光预设需要换成可调实现。",
+      "pitfall": "发光不要盖住人脸；需要区分文字发光和整张画面发光。",
+      "replicationStatus": "未逐条实测",
+      "path": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\outputs\\特效学习_20261014\\media\\7126545039869742375.mp4",
+      "still": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\outputs\\特效学习_20261014\\frames\\7126545039869742375.jpg"
+    },
+    {
+      "id": "7670088667519618330",
+      "effect": "文字遮罩片头",
+      "difficulty": "中",
+      "author": "斯琪教剪辑",
+      "source": "https://www.douyin.com/video/7670088667519618330",
+      "steps": "黑底白字制作文字动画并放大到画外；导出成字样素材后与实拍画面叠放，用混合模式显示字内画面，后段将不透明度降到0。",
+      "chatcutRoute": "黑底白字视频＋合适的混合模式与不透明度；也可用 HTML pixel effect 文字 alpha 遮罩。需确认字体。",
+      "pitfall": "不能仅把透明文字叠在视频上；字形内部必须显示真实视频，收尾应露出完整画面。",
+      "replicationStatus": "未逐条实测",
+      "path": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\outputs\\特效学习_20261014\\media\\7670088667519618330.mp4",
+      "still": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\outputs\\特效学习_20261014\\frames\\7670088667519618330.jpg"
+    },
+    {
+      "id": "7500879385257233716",
+      "effect": "水中倒影轮播",
+      "difficulty": "中",
+      "author": "大鹅剪辑",
+      "source": "https://www.douyin.com/video/7500879385257233716",
+      "steps": "多图水平排列与平移，上层是正片，下层垂直镜像，调整布局与边界；时间线上复制替换图片轮播。",
+      "chatcutRoute": "原生多轨/镜像，或单输入 HTML 倒影＋确定性水波；已验证倒影基础。",
+      "pitfall": "完整轮播还需多图和移动轨迹；本次样片只验证单输入倒影。",
+      "replicationStatus": "单输入倒影基础已原生实测",
+      "path": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\outputs\\特效学习_20261014\\media\\7500879385257233716.mp4",
+      "still": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\outputs\\特效学习_20261014\\frames\\7500879385257233716.jpg"
+    },
+    {
+      "id": "7499067565587893544",
+      "effect": "旅行碎片三分屏",
+      "difficulty": "中",
+      "author": "大鹅剪辑",
+      "source": "https://www.douyin.com/video/7499067565587893544",
+      "steps": "三层视频分成圆角竖栏，保留各自构图；随后切换布局并按节奏移动画面。",
+      "chatcutRoute": "矩形蒙版＋多轨＋位置/缩放关键帧；圆角与卡点用参数控制。",
+      "pitfall": "分屏后分别检查主体；不能把三个不同构图的画面统一中心裁切。",
+      "replicationStatus": "未逐条实测",
+      "path": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\outputs\\特效学习_20261014\\media\\7499067565587893544.mp4",
+      "still": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\outputs\\特效学习_20261014\\frames\\7499067565587893544.jpg"
+    },
+    {
+      "id": "7507975936181603619",
+      "effect": "影院立体滚动画面",
+      "difficulty": "高",
+      "author": "大鹅剪辑",
+      "source": "https://www.douyin.com/video/7507975936181603619",
+      "steps": "多图横向排列，复制多层，并使用带透视的全局效果形成影院屏幕；前后层的移动和滚动结合。",
+      "chatcutRoute": "多输入合成＋透视/3D 变换；可研究 HTML/WebGL，但不能假设剪映预设能直接导入。",
+      "pitfall": "大面积透视、层间遮挡、同帧同步与高分辨率性能都需要单独实测。",
+      "replicationStatus": "待专项实现",
+      "path": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\outputs\\特效学习_20261014\\media\\7507975936181603619.mp4",
+      "still": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\outputs\\特效学习_20261014\\frames\\7507975936181603619.jpg"
+    },
+    {
+      "id": "7440884858764774694",
+      "effect": "文字粒子消散",
+      "difficulty": "中",
+      "author": "达达剪辑分享",
+      "source": "https://www.douyin.com/video/7440884858764774694",
+      "steps": "文字先做溶解退出，随后叠加粒子视频并去除黑底；金色版本还叠加金色素材。",
+      "chatcutRoute": "现成粒子视频＋混合模式；或从文字 alpha 采样，写固定随机种子的粒子 MG。",
+      "pitfall": "素材叠加式烟雾不等于从每一个字的笔画生成粒子；必须说明实现层级。",
+      "replicationStatus": "未逐条实测",
+      "path": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\outputs\\特效学习_20261014\\media\\7440884858764774694.mp4",
+      "still": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\outputs\\特效学习_20261014\\frames\\7440884858764774694.jpg"
+    },
+    {
+      "id": "7533915293501279548",
+      "effect": "人物花瓣消散转场",
+      "difficulty": "高",
+      "author": "晓鹏哥",
+      "source": "https://www.douyin.com/video/7533915293501279548",
+      "steps": "先拍转身动作，抽取画面到外部 AI 特效服务生成消散，再回剪映拼接、雾化与音乐。",
+      "chatcutRoute": "外部视频生成/编辑后导入 ChatCut；ComfyUI＋VACE 可作研究方向，尚未验证相同效果。",
+      "pitfall": "抽帧、动作接点、背景一致性和生成的人体变形都决定成败；单纯叠粒子不是同款。",
+      "replicationStatus": "需外部 AI；未生成验证",
+      "path": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\outputs\\特效学习_20261014\\media\\7533915293501279548.mp4",
+      "still": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\outputs\\特效学习_20261014\\frames\\7533915293501279548.jpg"
+    },
+    {
+      "id": "7385503394309410099",
+      "effect": "人像换背景",
+      "difficulty": "中",
+      "author": "华哥剪辑",
+      "source": "https://www.douyin.com/video/7385503394309410099",
+      "steps": "教程展示智能抠像后分别换纯色、图案与视频背景，前景和背景分轨。",
+      "chatcutRoute": "ChatCut 内置 AI Portrait Cutout；前景完整片段抠图，背景独立轨。",
+      "pitfall": "重点检查头发、手指、桌边、运动模糊；内置支持不等于每条素材都能干净抠出。",
+      "replicationStatus": "原生功能已查到，未运行本片抠图",
+      "path": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\outputs\\特效学习_20261014\\media\\7385503394309410099.mp4",
+      "still": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\outputs\\特效学习_20261014\\frames\\7385503394309410099.jpg"
+    }
+  ],
+  "guidance": "先看表达，再决定效果。对白与表演已有力量时保留原镜头；效果落在动作接点、音乐重音或情绪转折。",
+  "guides": [
+    {
+      "name": "三条教程逐步操作",
+      "path": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\outputs\\特效学习_20261014\\三条教程_逐步操作与ChatCut对应.txt"
+    },
+    {
+      "name": "学习结论与接续说明",
+      "path": "D:\\Users\\Lenovo\\Documents\\ChatGPT\\自媒体\\outputs\\特效学习_20261014\\学习结论与接续说明.txt"
+    }
+  ]
+}

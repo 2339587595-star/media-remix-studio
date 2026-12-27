@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "xiaoya-publisher",
+  "version": "0.1.0",
+  "description": "视频号和抖音本机发片：自动准备文件、封面、文案和执行时间，用户逐条确认后才提交。",
+  "author": {"name": "小鸦本机工作台"},
+  "extensions": {"com.openai": {"interface": {
+    "displayName": "小鸦发片",
+    "shortDescription": "视频号与抖音，确认后自动发片",
+    "longDescription": "复用本机扫码登录，读取本地成片和文案，展示发布单并等待用户确认；确认后立即或预约执行，保留母版，有原创声明入口则尝试开启，没有则跳过。",
+    "developerName": "小鸦本机工作台",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": ["用小鸦发片准备视频号和抖音，发布前给我确认。", "用小鸦发片查看账号连接和发布队列。"]
+  }}}
+}

@@ -1,0 +1,17 @@
+<!doctype html><style>canvas{display:block;width:100%;height:100%;}</style><canvas></canvas>
+<script type="module">
+import originalMount from './original.js';
+export default function mount(args) {
+  let props = args.props || {};
+  const controller = originalMount(args);
+  return {
+    update(update) { props = update.props || {}; controller.update?.(update); },
+    render(frame) {
+      controller.render({...frame,
+        progress: Number(props.clipProgressStart ?? 0) + frame.progress * Number(props.clipProgressSpan ?? 1),
+        timeSeconds: Number(props.clipTimeOffset ?? 0) + frame.timeSeconds});
+    },
+    dispose() { controller.dispose(); }
+  };
+}
+</script>

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "bgm-audition": {
+      "type": "stdio",
+      "command": "C:/Users/39516/Documents/Codex/2026-10-07/github-github-github/work/video-env/Scripts/python.exe",
+      "args": [
+        "${PLUGIN_ROOT}/server.py"
+      ],
+      "env": {
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}

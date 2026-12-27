@@ -1,0 +1,20 @@
+const {chromium}=require('../../../work/ac_rework_20261013/node_modules/playwright');
+const path=require('path'),fs=require('fs');
+(async()=>{const browser=await chromium.launch({channel:'msedge',headless:true});try{
+ const page=await browser.newPage({viewport:{width:1440,height:1050}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto('http://127.0.0.1:13214');await page.waitForFunction(()=>window.workbench?.state?.clips.length>0);
+ const p=await page.evaluate(async()=>{const baseline=await api('/api/version?id=lanxiang_r06_baseline');const p=await api('/api/projects',{source_project:'lanxiang_r06',source_version:baseline.id,state:baseline.snapshot,name:'联调 · 完整要求保存与入口'});const o=document.createElement('option');o.value=p.id;o.textContent=p.name;$('projectSelect').append(o);await window.workbench.loadProject(p.id);return p.id;});
+ const text='镜头2：无用字幕用蒙太奇避开；镜头3：求主子恩赐原声放出来。完整保存这一段，后面的字也不能只进入版本标题。';
+ await page.locator('#revisionPrompt').fill(text);await page.locator('#musicPrompt').fill('0—7秒杂音有点多；BGM循环前35秒重新卡点');await page.locator('#assetPrompt').fill('三妹妹');
+ await page.locator('.clip[data-id="lx_S03"]').click();await page.locator('#clipRequest').fill('场景进入一秒后再说原台词');
+ await page.locator('#saveVersion').click();await page.waitForFunction(t=>window.workbench.version.snapshot.instruction_notes?.revision===t,text);
+ await page.reload();await page.waitForFunction(()=>window.workbench?.state?.instruction_notes?.music);
+ if(await page.locator('#revisionPrompt').inputValue()!==text)throw Error('Long instructions lost');
+ await page.locator('.clip[data-id="lx_S03"]').click();if(await page.locator('#clipRequest').inputValue()!=='场景进入一秒后再说原台词')throw Error('Clip notes lost');
+ await page.locator('#compileRequest').click();await page.locator('#compiledRequest').waitFor();const compiled=await page.locator('#compiledRequest').inputValue();
+ for(const needle of [text.split('；')[0],'0—7秒','三妹妹','场景进入一秒','最终镜头方案'])if(!compiled.includes(needle))throw Error('Prompt missing: '+needle);
+ await page.locator('#closeModal').click();if(await page.locator('#renderShots').textContent()!=='生成镜头预览')throw Error('Shot button missing');if(!(await page.locator('#renderVersion').textContent()).includes('完整视频'))throw Error('Full-video button missing');
+ await page.addStyleTag({content:'html{scroll-behavior:auto!important}'});const out=path.resolve(__dirname,'../.local/request-browser');fs.mkdirSync(out,{recursive:true});await page.locator('#edit .editor').screenshot({path:path.join(out,'workflow.png')});
+ if(errors.length)throw Error(errors.join('\n'));
+ fs.writeFileSync(path.join(out,'receipt.json'),JSON.stringify({passed:true,project:p,checks:['long notes persist','music request persists','clip instructions persist','full prompt includes all fields','two distinct generation actions'],errors},null,2));console.log('REQUEST UI AND PERSISTENCE PASSED');
+ }finally{await browser.close();}})().catch(e=>{console.error(e);process.exit(1)});

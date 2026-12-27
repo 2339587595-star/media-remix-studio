@@ -1,0 +1,105 @@
+# ==========================================
+# Media Remix Studio - .gitignore
+# ==========================================
+
+# --- Video & Audio Media ---
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.flv
+*.wmv
+*.m4v
+*.ts
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.aac
+*.ogg
+*.wma
+
+# --- Archives & Binaries ---
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.tgz
+*.exe
+*.dll
+*.so
+*.dylib
+*.lib
+*.pyd
+
+# --- AI Models, Weights & Tensor Caches ---
+*.pth
+*.pt
+*.onnx
+*.safetensors
+*.ckpt
+*.bin
+*.npy
+*.npz
+*.h5
+models/
+hf-cache/
+_clip_cache/
+cache_segs/
+_mobile_proxy_cache/
+
+# --- Secrets, Credentials & Local Runtime ---
+.env
+.env.*
+!.env.example
+.local/
+*.pem
+*.key
+*.pfx
+*.p12
+*credentials*
+*secret*
+*cookie*
+*.db
+*.sqlite
+*.sqlite3
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Node / Frontend ---
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+npm-debug.log*
+yarn-error.log*
+
+# --- Logs, Temp & OS / IDE ---
+logs/
+tmp/
+temp/
+*.log
+*.lnk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.claude/
+.codex-remote-attachments/
+outputs/
+验收成片/
+给用户看/

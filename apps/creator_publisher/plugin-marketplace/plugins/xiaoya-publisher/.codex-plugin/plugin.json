@@ -1,0 +1,13 @@
+{
+  "name": "xiaoya-publisher",
+  "version": "0.1.0",
+  "description": "视频号与抖音本机发布，用户确认后执行。",
+  "author": {"name": "小鸦本机工作台"},
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "小鸦发片",
+    "shortDescription": "视频号与抖音，确认后自动发片",
+    "defaultPrompt": ["用小鸦发片准备视频号和抖音，发布前给我确认。", "用小鸦发片查看账号连接和发布队列。"]
+  }
+}

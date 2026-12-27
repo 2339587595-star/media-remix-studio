@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "creator_publisher": {
+      "type": "stdio",
+      "command": "C:/Users/39516/AppData/Local/Programs/Python/Python313/python.exe",
+      "args": ["${PLUGIN_ROOT}/server/mcp_server.py"],
+      "env": {
+        "PYTHONIOENCODING": "utf-8",
+        "CREATOR_PUBLISHER_ROOT": "D:/Users/Lenovo/Documents/ChatGPT/自媒体/apps/creator_publisher"
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "bgm-audition-local",
+  "interface": {
+    "displayName": "本地配乐工具"
+  },
+  "plugins": [
+    {
+      "name": "bgm-audition",
+      "source": {
+        "source": "local",
+        "path": "./plugins/bgm-audition"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "storyboard-previews",
+  "version": "0.1.1",
+  "description": "本机批量生成视频的低倍速连续分镜预览图。",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "低倍速分镜预览",
+    "shortDescription": "视频批量拆分镜预览",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "用低倍速分镜预览插件为我的视频生成逐时接触图。"
+    ]
+  }
+}

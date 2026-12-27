@@ -1,0 +1,17 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "bgm-audition",
+  "version": "0.1.0",
+  "description": "用现有yt-dlp查B站与YouTube曲目信息，下载完整音轨并校验，少量分批供人工试听。",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "BGM本地试听",
+        "shortDescription": "B站与YouTube找歌、下载、直接试听",
+        "defaultPrompt": [
+          "找几首宏大递进纯音乐，下载后直接在聊天里让我听。"
+        ]
+      }
+    }
+  }
+}

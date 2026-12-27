@@ -1,0 +1,20 @@
+{
+  "name": "storyboard-previews-local",
+  "interface": {
+    "displayName": "本地分镜预览工具"
+  },
+  "plugins": [
+    {
+      "name": "storyboard-previews",
+      "source": {
+        "source": "local",
+        "path": "./plugins/storyboard-previews"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
